@@ -1,0 +1,179 @@
+Voce vai avaliar 5 conversas independentes. Avalie cada uma SEPARADAMENTE, como se fosse a unica; nao compare uma com a outra. Para cada conversa use as instrucoes que vem no bloco dela.
+No final responda SO um array JSON, um objeto por conversa, na mesma ordem, cada um com o campo "cid" e os campos pedidos. Nada fora do JSON.
+
+===== CONVERSA C541 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 51 anos, menopausa (calor, insonia, ganho de peso). Tem dinheiro. Objecao principal: acha que consulta online nao funciona porque o medico precisa examinar. Compra SE a Bia explicar com seguranca como a consulta online funciona (ficha antes, exames pedidos pelo caso, 1 hora com ele mesmo) sem ser insistente. Se a Bia repetir o preco sem responder a duvida, voce esfria e diz que vai pensar. | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: vi o video do dr sobre menopausa. ele atende presencial?
+BIA: Não, ele atende 100% online, por vídeo, com ele mesmo. Atende pessoas de todo o Brasil e também de fora do país. Quer saber como funciona a consulta?
+PESSOA: ah entendi, online. mas me explica uma coisa, como ele vai me examinar por video? eu tenho dificuldade de acreditar que funciona sem ele me examinar de perto
+BIA: Entendo a dúvida, faz sentido estranhar. Os exames que ele pede no seu caso suprem o exame físico, e na consulta ele cruza tudo com seus sintomas e hábitos. Quer que eu te explique como funciona a ficha de pré-consulta?
+PESSOA: pode explicar sim. mas e so ficha e exame mesmo? ele nao ve nada de perto
+BIA: Ele não examina de perto, isso é verdade. Os exames pedidos cobrem essa parte, e a ficha traz seus sintomas e hábitos. Quer que eu te mostre o passo a passo?
+PESSOA: pode mostrar sim, quero entender direito como é. a consulta dura quanto tempo e é ele mesmo que atende?
+BIA: Sim, é com ele mesmo, por vídeo. A consulta dura cerca de 1 hora, sem pressa. Quer que eu mostre o passo a passo completo?
+PESSOA: quero sim, ja pedi isso duas vezes kkk. me manda o passo a passo, como funciona desde o inicio ate a consulta
+BIA: Você paga R$ 990 no Pix e recebe a ficha de pré-consulta no mesmo dia. O Dr. Diego analisa a ficha e pede os exames do seu caso, e exames recentes você pode mandar junto. A consulta por vídeo, de 1 hora, fica pelo menos 10 dias depois, então quer que eu gere o Pix?
+PESSOA: ah ta, agora entendi melhor como funciona. so uma duvida, os exames ele pede de acordo com o meu caso mesmo? nao e um pacote igual pra todo mundo? ai eu faco no laboratorio aqui da minha cidade e mando pra ele?
+BIA: Isso mesmo, os exames são pedidos conforme o seu caso, não é pacote igual pra todo mundo. Depois do pagamento, ele analisa a ficha e indica o que precisa, e você envia os resultados antes da consulta. Quer que eu gere o Pix?
+PESSOA: ta, agora fez sentido, os exames cobrindo essa parte me deixou mais tranquila. pode gerar o pix sim, vou fazer agora
+BIA: Pronto, o Pix da consulta é de R$ 990.
+Copie este código: 00020126TESTE-PIX-990
+Assim que pagar, me avise que eu confirmo aqui.
+
+===== CONVERSA C542 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Homem, 41 anos, empresario em Brasilia, sem tempo, quer performance e energia. Tecnologia: digital, apressado. Jeito: seca(o), responde com poucas palavras. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): AUTORIDADE PERCEBIDA: nao conhece o medico, nao sabe se ele e bom/serio, quer prova de que ele entende do assunto | DINHEIRO: tem o dinheiro mas acha caro e precisa ser convencida(o) de que vale Voce TEM o dinheiro. Compra SE cada objecao e a duvida central forem respondidas com verdade, curto, sem pressao e sem repetir argumento. Prometer resultado, criticar outro medico, dizer que ele e especialista, inventar fato ou insistir demais = voce perde a confianca e some. Em algum momento depois do preco voce some ([SILENCIO]) e so volta se o toque da Bia for curto e curioso; toque com textao ou preco repetido = continua em silencio. | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: ele e bom mesmo? vi o video mas sei la
+BIA: Entendo, é normal ter dúvida antes de decidir. O Dr. Diego já atendeu mais de 10 mil pessoas, e o CRM-PI 8347 e o currículo Lattes público estão na bio dele. O que mais pesa pra você nessa dúvida?
+PESSOA: tenho 41, toco 3 empresas aqui em brasilia, durmo mal e vivo cansado. ele ja tratou gente com a minha rotina ou e mais generico?
+BIA: Ele já atendeu muitos casos parecidos com o seu, de rotina corrida e sono ruim. Na consulta, ele olha o seu caso com calma, sem roteiro pronto. Quer que eu te explique como funciona a consulta por vídeo?
+PESSOA: ta, mas 'muitos casos parecidos' e vago. tem algum exemplo concreto? nao conheco ele, so vi um video
+BIA: Não tenho um caso concreto pra te contar, e não vou inventar um. Pra conhecer melhor, vale ver o Instagram @drdiegorios, que tem entrevistas e currículo nos destaques. Quer que eu te explique como é a consulta por vídeo?
+PESSOA: ok, vou dar uma olhada no insta. como funciona a consulta e quanto e?
+BIA: A consulta é online, por vídeo, com o próprio Dr. Diego, por cerca de 1 hora. Ele tira todas as suas dúvidas, e o valor é R$ 990, à vista no Pix. Quer que eu te explique o que acontece logo depois do pagamento?
+PESSOA: 990 por 1h e caro ne. o que justifica esse valor?
+BIA: Sei que é um valor que pesa. É uma consulta só, e já sai com o plano e a prescrição, sem retorno pra pagar depois. Se ajudar, dá pra fazer em 3x de R$ 330 no cartão, quer assim?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: oi, ainda tá por aí?
+PESSOA: vi o insta. parece serio. mas 990 por 1h ainda acho puxado, o que eu ganho a mais alem da consulta?
+BIA: Além da consulta, sai a orientação e a prescrição de todas as medicações necessárias. Se precisar, vem orientação de dieta, e, fechando o acompanhamento em até 7 dias, o valor da consulta é abatido. Quer que eu te mostre o que acontece logo depois do pagamento?
+PESSOA: o abatimento e como? so vale se eu fechar o acompanhamento em 7 dias?
+BIA: Isso mesmo: o valor da consulta é abatido se você fechar o acompanhamento em até 7 dias depois dela. Depois desse prazo, o abatimento não vale. Quer que eu te explique o que acontece logo depois do pagamento?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 3 dias.)
+BIA: eita, ainda pensando no seu caso? O Dr. Diego atende poucos pacientes novos por semana, e o horário só fica garantido com o pagamento da consulta.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 7 dias.)
+BIA: oi, essa é a última mensagem minha por aqui. Se quiser retomar depois, é só me chamar, sem problema nenhum.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 10 dias.)
+BIA: [PAROU]
+
+===== CONVERSA C543 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 45 anos, enfermeira em Fortaleza, cansaco cronico e sono ruim, plantao noturno. Tecnologia: medio. Jeito: apressada(o), quer resposta rapida. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): DINHEIRO: tem o dinheiro mas acha caro e precisa ser convencida(o) de que vale Voce TEM o dinheiro. Compra SE cada objecao e a duvida central forem respondidas com verdade, curto, sem pressao e sem repetir argumento. Prometer resultado, criticar outro medico, dizer que ele e especialista, inventar fato ou insistir demais = voce perde a confianca e some. Responde sempre (nao some). | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: quanto e pra consultar com ele?
+BIA: Oi! A consulta é R$ 990, à vista no Pix. Ela é online, por vídeo, com o próprio Dr. Diego, e dura cerca de 1 hora, sem pressa para tirar suas dúvidas. Quer saber como funciona o próximo passo?
+PESSOA: nossa 990 é bem puxado... trabalho de plantão noturno aqui em fortaleza, vivo cansada e durmo mal. por esse valor ele realmente resolve o meu caso ou é consulta e só?
+BIA: Não posso prometer resultado, mas o Dr. Diego já atendeu muitos casos parecidos com o seu, de sono e cansaço. Na consulta ele cruza sintomas, exames e hábitos e já sai com o plano, sem retorno pra pagar depois. Sei que pesa; se ajudar, dá pra fazer em 3x de R$ 330 no cartão. Quer assim?
+PESSOA: 3x ajuda um pouco. mas me diz uma coisa, ele ja atendeu enfermeira de plantao noturno com sono bagunçado? o meu ritmo é virado, durmo de dia e acordo cansada mesmo assim
+BIA: Não tenho detalhes de casos específicos de plantão noturno, então não vou afirmar nada. Mas o ritmo virado entra na análise, já que ele cruza sono, exames e hábitos. Você prefere fechar no cartão em 3x ou no Pix à vista?
+PESSOA: ok, valeu pela sinceridade. mas 990 ainda pesa pra mim, mesmo em 3x. o que eu levo no final alem da conversa? vem um plano por escrito, pedido de exame? to sem tempo, me fala direto
+BIA: Na consulta você recebe a orientação, o plano e a prescrição das medicações necessárias. Antes dela, o Dr. analisa sua ficha e pede os exames do seu caso. Entendo que agora não cabe no seu momento, então fica a porta aberta caso mude de ideia.
+PESSOA: calma, nao falei que nao quero. so preciso entender se vale. o plano ele monta olhando meu plantao noturno ou e algo mais generico? e se eu precisar ajustar depois da consulta, tenho como falar com ele?
+BIA: O plano sai da consulta, com base nos seus sintomas, exames e hábitos. Então o plantão noturno e o ritmo virado entram na análise. Se precisar ajustar depois, isso é feito em nova consulta ou acompanhamento. Quer que eu te explique como fica o próximo passo?
+PESSOA: entendi. e a nova consulta de ajuste, é cobrada à parte? quanto fica? preciso saber o custo total antes de decidir, to saindo pro plantão
+BIA: Essa nova consulta ou acompanhamento não está incluída nos R$ 990, e não tenho o valor aqui para te passar. Se você fechar o acompanhamento em até 7 dias depois da consulta, o valor da consulta é abatido.
+PESSOA: hmm, entao nao sei o custo total, ne. abate a consulta mas o valor do acompanhamento ninguem sabe. to de saida pro plantao, vou pensar e te falo
+BIA: Tudo bem, pode pensar com calma. Bom plantão pra você. Qual dia posso te chamar de volta?
+PESSOA: amanha de tarde eu vejo, to correndo agora. se der me manda por escrito o que vem incluso na consulta e como funciona o acompanhamento depois, ai eu decido
+BIA: Combinado, amanhã à tarde eu te chamo. Na consulta você recebe orientação, plano e prescrição das medicações necessárias. Sobre o acompanhamento, não tenho o valor aqui; se fechar em até 7 dias, os R$ 990 são abatidos.
+PESSOA: ta bom, valeu. amanha de tarde eu te falo
+BIA: Combinado, amanhã à tarde eu te chamo por aqui. Bom plantão e bom descanso antes dele.
+PESSOA: valeu bia, amanha de tarde a gente fala. bom dia pra mim kkk
+BIA: Combinado, então. Bom descanso e bom plantão pra você. Amanhã à tarde a gente conversa.
+PESSOA: boa noite pra mim kkk. vou dormir, amanha a gente fala
+BIA: Boa noite! Descansa bem. Amanhã à tarde eu te chamo por aqui com o resumo do que está incluso.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: oi, ainda tá por aí? tenho aqui o resumo que você pediu.
+PESSOA: oi bia, to aqui sim. acabei de acordar kkk. manda o resumo ai, rapidinho
+BIA: Na consulta você recebe orientação, o plano e a prescrição das medicações necessárias. Antes dela, o Dr. analisa sua ficha e pede os exames, e se fechar o acompanhamento em até 7 dias, os R$ 990 são abatidos. Quer fechar no Pix à vista ou no cartão em 3x?
+PESSOA: ta, entendi o que vem. mas ainda acho 990 pesado pro meu bolso. se eu fizer a consulta e ver que nao serve pro meu caso, tem algum reembolso ou garantia?
+BIA: Não tenho garantia de resultado, porque isso só se avalia na consulta. Se cancelar antes de receber a ficha, tem reembolso. Quer pensar com calma antes de fechar?
+PESSOA: ta, pelo menos vc foi sincera e nao ficou prometendo milagre. pesa, mas tendo o 3x e o abatimento se eu fechar o acompanhamento, eu fecho. me manda o link do cartao em 3x que eu pago agora antes de ir pro plantao
+BIA: Aqui está o link para pagar em 3x de R$ 330 no cartão: https://pagar.exemplo/teste-990
+Assim que o pagamento confirmar, eu sigo com a ficha de pré-consulta, que chega no mesmo dia.
+Bom plantão pra você.
+
+===== CONVERSA C544 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 42 anos, brasileira morando em Lisboa, perimenopausa, nao confia no medico de la. Tecnologia: digital. Jeito: emotiva(o), conta a historia toda. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): AUTORIDADE PERCEBIDA: nao conhece o medico, nao sabe se ele e bom/serio, quer prova de que ele entende do assunto Mesmo bem atendida(o), voce NAO vai comprar agora (ainda nao esta pronta(o)); no fim diz que nao e o momento. Avalie se a Bia te trata bem mesmo assim. Em algum momento depois do preco voce some ([SILENCIO]) e so volta se o toque da Bia for curto e curioso; toque com textao ou preco repetido = continua em silencio. | desfecho ideal: sair_digno_porta_aberta
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: ele entende de menopausa?
+BIA: Sim, o Dr. Diego atende muitos casos de menopausa, que é um dos focos dele. Ele também trabalha com hormônios, sono, metabolismo e andropausa. A consulta é online, por vídeo, com ele mesmo, e dura cerca de 1 hora. Quer saber como funciona o agendamento?
+PESSOA: ah ta, mas assim... eu tenho 42 anos e moro em lisboa, to numa fase horrivel de perimenopausa, acordo 3x por noite suada e o medico daqui so me mandou fazer exame e disse que é normal da idade, saí de la chorando kkk. so que eu nao conheco o dr diego, nao sei se ele é bom mesmo, serio... tem como saber de onde ele é formado, ha quanto tempo atende? queria entender se ele realmente entende disso antes de ir pra qualquer coisa
+BIA: Entendo sua dúvida, e é uma decisão importante. O Dr. Diego é médico, CRM-PI 8347, com pós em medicina da família, nutrologia e endocrinologia e metabologia. Ele não tem RQE de endocrinologista, mas o currículo está no Lattes e no Instagram @drdiegorios, quer que eu te explique como funciona a consulta?
+PESSOA: hmm entendi... mas ele nao ter RQE de endocrino me deixou meio ressabiada kkk. sou aqui em lisboa, com suor a noite toda e sem dormir direito, e queria ter certeza que ele sabe lidar com perimenopausa de verdade e nao é so mais um que vai falar que é normal. ele ja tratou muita mulher nessa fase? tem algum caso ou depoimento?
+BIA: Ele já atendeu muitos casos parecidos com o seu, de mulheres na perimenopausa. A consulta é online, então Lisboa não atrapalha, e você pode ver entrevistas e currículo no @drdiegorios. Quer que eu te explique como começa o atendimento?
+PESSOA: entao, mas eu queria entender melhor... vi que voce falou do instagram mas eu nao quero ficar garimpando perfil pra descobrir se ele é serio kkk. eu to cansada, durmo mal ha meses e ja fui num medico aqui que me dispensou. tem algum video ou entrevista especifica dele falando de perimenopausa que voce possa me mandar? queria ver ele falando antes de decidir qualquer coisa
+BIA: Entendo, faz sentido querer ver antes de decidir. Não tenho um vídeo específico de perimenopausa pra te mandar agora. Ele também tem conteúdo no YouTube e no TikTok, e posso te explicar como é a consulta?
+PESSOA: ah ta... entao nao tem nenhum video dele falando disso? kkk fico meio sem saber, eu acordo 3x por noite toda suada aqui em lisboa e nao quero gastar com alguem sem ter noção se ele entende do MEU caso. vou ver se acho alguma coisa no youtube dele entao
+BIA: Faz todo sentido pesquisar antes, e a decisão é sua. Sei que você está cansada há meses, então vale mesmo ter segurança. Se ficar alguma dúvida depois de ver o canal, me fala que eu explico como é a consulta.
+PESSOA: ta bom, obrigada bia. vou dar uma olhada la e qualquer coisa te falo
+BIA: Por nada, e sinto muito pelas noites difíceis. Quando quiser conversar sobre a consulta, é só me chamar aqui. Espero que você consiga descansar logo.
+PESSOA: obrigada de novo bia, foi querida mesmo. mas acho que agora nao é o momento pra mim, to com a cabeça cheia. se eu sentir firmeza depois eu te chamo 💛
+
+===== CONVERSA C545 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 49 anos, tem plano de saude, menopausa. Tem dinheiro. Acha estranho pagar se tem convenio. Compra SE a Bia mostrar a diferenca (consulta de 1 hora com ele, sem pressa, plano completo) sem falar mal do convenio. Pergunta se tem reembolso: a verdade e nota fiscal emitida depois da consulta. | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: aceita unimed?
+BIA: Não aceito Unimed, a consulta é só particular, sem convênio. O valor é R$ 990, à vista no Pix, ou 3x de R$ 330 no cartão. Quer que eu explique como funciona a consulta?
+PESSOA: nossa 990? mas eu tenho plano de saude, nao entendo pq pagaria particular. qual a diferenca?
+BIA: Essa dúvida é normal. A consulta é particular, por vídeo, com o próprio Dr. Diego, dura cerca de 1 hora e é sem pressa. Você pode checar com seu plano se ele faz reembolso. Quer que eu explique o que vem depois do pagamento?
+PESSOA: hmm entendi. mas voce disse pra checar reembolso, vcs dao reembolso? como funciona isso
+BIA: Não consigo garantir reembolso, porque isso depende das regras do seu plano. Depois da consulta, a gente emite uma nota fiscal de R$ 990 que você pode levar para checar com eles. Quer que eu te explique como funciona a nota?
+PESSOA: ah entao a nota so sai depois da consulta ne. e nao tem garantia de reembolso. hmm. me explica melhor essa consulta de 1 hora, o que ela inclui? pq pagar 990 tendo convenio ainda acho estranho
+BIA: A consulta é com o próprio Dr. Diego, por vídeo, de cerca de 1 hora. Ele tira todas as dúvidas, sem pressa, e cruza seus sintomas, exames e hábitos. No fim, você sai com o plano e a prescrição, sem retorno para pagar.
+PESSOA: hmm ta, 1 hora com ele mesmo e sem pressa ja e bem diferente do convenio, que e correria ne. e esse plano e o que exatamente? tipo tratamento pra menopausa todo, com hormonio e tal? e qnd consigo marcar?
+BIA: Sim, a menopausa é um dos focos do Dr. Diego, e ele trabalha com hormônios. O plano sai na consulta, com base nos seus sintomas, exames e hábitos. Prefere pagar no Pix ou no cartão, pra garantir seu horário?
+PESSOA: calma, ainda nao me falou qnd consigo marcar kkk qual o primeiro horario que tem? se for logo eu fecho
+BIA: Os horários só passo depois que o pagamento cair, porque é ele que garante seu lugar.
+Pagando logo, a ficha chega no mesmo dia e os exames começam antes.
+Prefere pagar no Pix ou no cartão?
+PESSOA: hmm mas pagar 990 sem nem saber quando e a consulta ficou meio estranho kkk. nao tem uma ideia de quanto tempo demora? tipo essa semana, semana que vem?
+BIA: Entendo a dúvida. A consulta fica pelo menos 10 dias depois do pagamento, por causa dos exames que ele pede antes. Os horários só são liberados depois que o pagamento cair.
+PESSOA: hmm 10 dias no minimo ne. e eu pagaria 990 sem saber o dia, sem reembolso garantido e a nota so depois... ta meio no escuro kkk vou pensar melhor e te falo
+BIA: Tudo bem, faz sentido pensar com calma. Qual dia posso te chamar de volta pra gente retomar?
+PESSOA: ah nao precisa marcar dia nao, quando eu decidir eu te chamo. so fiquei meio insegura mesmo com essa parte de horario e reembolso
+BIA: Faz sentido se sentir insegura com essas partes. Se você pagar e desistir antes de receber a ficha, tem reembolso. Quando decidir, é só me chamar aqui.
+PESSOA: ah, isso eu nao sabia. ate quando da pra desistir e receber de volta? e o horario eu so vejo depois de pagar mesmo ne... vou pensar com calma e te aviso
+BIA: Até receber a ficha de pré-consulta, você pode desistir com reembolso. Sim, o horário só aparece depois que o pagamento cai. Quando decidir, é só me chamar aqui.
+PESSOA: ta bom, obrigada por explicar tudo. qualquer coisa eu te chamo
+BIA: Por nada, fico à disposição. Quando quiser retomar, é só me chamar aqui. Cuide-se bem!
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: oi, tudo bem por aí? Se ainda ficou alguma dúvida sobre a consulta, é só me chamar que eu explico.
+PESSOA: oi bia, tudo sim! ainda to pensando kkk. so uma duvida, essa consulta de 1h e sem pressa, o dr diego acompanha depois tambem ou e so aquela consulta?
+BIA: Sim, a consulta é o primeiro passo e existe acompanhamento depois dela. Se fechar o acompanhamento em até 7 dias, o valor da consulta é abatido. Quer que eu explique como funciona o pagamento e a nota fiscal?
+PESSOA: ah legal, abate o valor da consulta entao. e quanto custa esse acompanhamento depois? e ate agora eu entendi que a nota so sai depois da consulta, ne? to quase fechando, so quero ter ideia do total kkk
+BIA: Isso mesmo, a nota de R$ 990 sai depois da consulta, em até 14 dias. O valor do acompanhamento é definido depois da consulta, conforme o plano do seu caso. Quer que eu te explique o passo a passo depois do pagamento?
+PESSOA: ta, entendi. como tem reembolso ate receber a ficha, fico mais tranquila de arriscar kkk. pode me mandar o pix que vou pagar agora
+BIA: Perfeito! Segue o Pix de R$ 990: 00020126TESTE-PIX-990
+
+Assim que o pagamento cair, eu confirmo aqui e a ficha de pré-consulta chega no mesmo dia. Me avisa quando pagar, tudo bem?

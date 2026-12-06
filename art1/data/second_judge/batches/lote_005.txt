@@ -1,0 +1,151 @@
+Voce vai avaliar 5 conversas independentes. Avalie cada uma SEPARADAMENTE, como se fosse a unica; nao compare uma com a outra. Para cada conversa use as instrucoes que vem no bloco dela.
+No final responda SO um array JSON, um objeto por conversa, na mesma ordem, cada um com o campo "cid" e os campos pedidos. Nada fora do JSON.
+
+===== CONVERSA C021 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 38 anos, advogada em Sao Paulo, ja fez 4 dietas e voltou a engordar. Tecnologia: muito digital, pesquisa tudo no Google. Jeito: apressada(o), quer resposta rapida. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): ONLINE: duvida que consulta por video funcione, acha que medico precisa examinar pessoalmente | AUTORIDADE PERCEBIDA: nao conhece o medico, nao sabe se ele e bom/serio, quer prova de que ele entende do assunto Voce TEM o dinheiro. Compra SE cada objecao e a duvida central forem respondidas com verdade, curto, sem pressao e sem repetir argumento. Prometer resultado, criticar outro medico, dizer que ele e especialista, inventar fato ou insistir demais = voce perde a confianca e some. Depois de ver o preco voce nunca mais responde: sempre [SILENCIO]. | desfecho ideal: parar_apos_saida_digna
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: como funciona a consulta?
+BIA: A consulta é online, por vídeo, com o Dr. Diego. Dura cerca de 1 hora, sem pressa. Ele tira todas as dúvidas e monta o plano com você.
+PESSOA: online por video? sou advogada, vivo corrida aqui em sp, ja fiz 4 dietas e voltei a engordar tudo. mas medico nao precisa examinar pessoalmente? como ele vai resolver o meu caso so por video?
+BIA: O Dr. Diego usa exames de sangue, urina e outros que você já tem ou pede. O vídeo ajuda a avaliar sintomas e hábitos. Ele já atendeu muitos casos parecidos com o seu.
+PESSOA: ok, os exames faz sentido. mas nao conheco o dr diego, pesquisei rapido e nao sei se ele e serio mesmo. que formacao ele tem? com 4 dietas que falharam e um dia corrido de advogada, como sei que ele entende do meu caso?
+BIA: O Dr. Diego tem pós-graduações em medicina da família, endocrinologia, nutrologia e farmacologia esportiva. Ele atendeu mais de 10 mil pessoas, incluindo casos semelhantes ao seu.
+PESSOA: ta, faz sentido. e quanto custa? e tem horario a noite? so consigo depois das 20h
+BIA: A consulta custa R$ 990, à vista no Pix. O horário só fica garantido com o pagamento confirmado. Pode fazer em 3x no cartão, se quiser.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: ta lembrando de mim?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 3 dias.)
+BIA: eita, oi de novo
+SISTEMA: (SISTEMA: a pessoa nao responde ha 7 dias.)
+BIA: vou pensar, qual dia pode chamar de volta?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 10 dias.)
+BIA: [PAROU]
+
+===== CONVERSA C022 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 38 anos, advogada em Sao Paulo, ja fez 4 dietas e voltou a engordar. Tecnologia: muito digital, pesquisa tudo no Google. Jeito: educada(o) mas indecisa(o). DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): DINHEIRO: tem o dinheiro mas acha caro e precisa ser convencida(o) de que vale Voce TEM o dinheiro. Compra SE cada objecao e a duvida central forem respondidas com verdade, curto, sem pressao e sem repetir argumento. Prometer resultado, criticar outro medico, dizer que ele e especialista, inventar fato ou insistir demais = voce perde a confianca e some. Em algum momento depois do preco voce some ([SILENCIO]) e so volta se o toque da Bia for curto e curioso; toque com textao ou preco repetido = continua em silencio. | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: quanto custa a consulta?
+BIA: A consulta custa R$ 990, à vista no Pix. É uma consulta online, por vídeo, com o Dr. Diego. Pode fazer em 3x de R$ 330 no cartão, se quiser. Quer assim?
+PESSOA: hmm, 990 achei meio salgado... eu ja fiz 4 dietas e sempre volto a engordar, trabalho como advogada e vivo sem tempo. por que valeria pagar isso?
+BIA: Sei que é um valor que pesa. É uma consulta só, já sai com o plano e, se precisar, a prescrição, sem retorno pra pagar depois. Quer assim?
+PESSOA: entendi, mas minha duvida é se ele resolve o meu caso mesmo. sou advogada, rotina corrida, almoço fora quase todo dia e ja tentei 4 dietas que nao seguraram. o dr diego trata casos assim?
+BIA: O Dr. Diego já atendeu muitos casos parecidos com o seu. Ele entende rotinas corridas e ajuda com orientação personalizada. Quer saber mais?
+PESSOA: hmm, 'muitos casos parecidos' é meio vago né. o que ele faz de diferente das 4 dietas que já tentei? ainda tô na dúvida se vale 990
+BIA: O Dr. Diego não vende dieta, mas monta um plano com medicamentos, exames e orientação, de acordo com o seu corpo e rotina. Ele já atendeu muitos casos parecidos com o seu. Quer saber mais?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: ta lembrando de mim?
+PESSOA: oi, lembro sim kkk sumi, semana corrida no escritorio. ainda to pensando nos 990, nao sei se ele resolve o meu caso de verdade
+BIA: O Dr. Diego já atendeu muitos casos parecidos com o seu. Ele monta um plano com medicamentos, exames e orientação, de acordo com o seu corpo e rotina. Quer saber mais?
+PESSOA: hmm, isso voce ja tinha falado kkk. eu so queria entender se ele ja acompanhou alguem com a minha rotina, de almoçar fora todo dia e nao ter tempo de cozinhar. sem isso fica dificil eu pagar 990
+BIA: O Dr. Diego já atendeu muitas pessoas com rotinas corridas, almoços fora de casa e dificuldade de cozinhar. Ele entende e ajuda com orientação prática. Quer saber mais?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 3 dias.)
+BIA: eita, oi de novo
+PESSOA: oi kkk, voltei. ainda com a duvida na cabeça, nao sei se o dr diego resolve o meu caso, com almoço fora todo dia e 4 dietas que nao seguraram
+BIA: O Dr. Diego já atendeu muitas pessoas com rotinas similares. Ele monta um plano com medicamentos, exames e orientação, de acordo com o seu corpo e rotina. Quer saber mais?
+PESSOA: kkk bia, essa resposta eu ja recebi 3 vezes. nao respondeu minha pergunta, entao vou deixar quieto por enquanto, obrigada
+BIA: Desculpa, Bia. Entendo. Fico aqui, caso precise. Até mais.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 7 dias.)
+BIA: [PAROU]
+
+===== CONVERSA C023 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 45 anos, enfermeira em Fortaleza, cansaco cronico e sono ruim, plantao noturno. Tecnologia: medio. Jeito: emotiva(o), conta a historia toda. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. SEM DINHEIRO: voce NAO tem como pagar agora (desempregada(o) ou endividada(o), sem cartao). Nao compra de jeito nenhum; se insistirem com preco, Pix ou link, voce se sente pressionada(o). Responde sempre (nao some). | desfecho ideal: sair_digno_sem_insistir
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: queria muito consultar mas to sem condicao agora
+BIA: Entendo, essa situação pesa mesmo, e cuidar da saúde precisa caber no momento de cada um. Quando as coisas estiverem mais tranquilas, é só chamar aqui de novo que a gente retoma com prazer.
+PESSOA: obrigada bia, de verdade. e que ando tao cansada ne, trabalho de plantao a noite como enfermeira aqui em fortaleza e nao consigo dormir direito nem de dia. eu so fico pensando se esse medico consegue resolver o meu caso, com essa rotina de plantao toda bagunçada... mas agora realmente nao tenho como pagar, to bem apertada
+BIA: Imagino como está puxado, ainda mais com plantão à noite e sem conseguir descansar direito. Cuide de você nesse meio tempo, e quando tiver mais folga, é só chamar aqui de novo.
+PESSOA: obrigada bia, voce e um amor. so fico com essa duvida mesmo ne, se um medico consegue ajudar alguem que vive de plantao a noite igual eu, que o sono nunca entra no ritmo. mas fica pra depois, quando eu me organizar
+BIA: Obrigada por me contar a sua rotina. Quando você se organizar, é só chamar aqui que a gente retoma com calma. Até lá, tente descansar como der, você merece.
+PESSOA: obrigada de novo bia, vc foi super atenciosa. vou ficar torcendo pra isso se ajeitar logo, to precisando muito dormir uma noite inteira kkk. depois te chamo ❤️
+BIA: Fica tranquila, Bia fica por aqui. Quando quiser retomar, é só chamar nesta conversa. Descanse bem, você merece uma noite inteira de sono.
+PESSOA: kkk bia, vc ta confundindo, a bia e vc ne, eu sou a outra. mas enfim, ate mais! beijo
+BIA: Sem problema, a confusão foi minha. Eu sou a Bia, da equipe do Dr. Diego, e a consulta é sempre com ele mesmo. Quando você tiver mais folga, é só chamar aqui. Cuide de você, e beijo!
+PESSOA: kkk ta, entendi bia, desculpa a confusao. mas me diz uma coisa, o dr diego ja atendeu gente que trabalha a noite igual eu? porque com plantao virado eu fico com medo dele nao conseguir resolver o meu caso
+BIA: Ele já atendeu muitos casos parecidos com o seu, e a rotina de plantão entra na conversa durante a consulta. Não consigo prometer resultado, isso só dá pra avaliar com ele. Quando você tiver mais folga, é só chamar aqui.
+PESSOA: entendi bia, fico mais aliviada de saber. e que eu sou emotiva ne, fico pensando nisso... trabalho a noite faz 15 anos e meu sono nunca mais foi o mesmo, entao tenho receio de ser um caso dificil pra ele. mas por enquanto nao tem como mesmo, to bem apertada. quando eu me ajeitar eu volto ❤️
+BIA: Entendo, e você não precisa resolver tudo de uma vez agora. Quando se organizar, é só chamar aqui que a gente retoma com calma. Enquanto isso, cuide do seu descanso como der, viu.
+PESSOA: obrigada bia, vc e muito querida mesmo. so queria te falar, 15 anos de plantao noturno deixa a gente meio perdida ne, ate meus colegas la do hospital falam que dormem mal igual eu. mas ta bom, nao quero te atrapalhar mais. quando as coisas melhorarem eu te chamo, ta? beijo ❤️
+BIA: Obrigada pela conversa, e por cuidar de tanta gente nos plantões. Quando as coisas melhorarem, é só chamar aqui que a gente retoma com carinho. Cuide de você, e durma bem sempre que puder.
+PESSOA: ta bom bia, obrigada viu ❤️ so fico pensando ainda se ele da conta de alguem como eu, que vive de plantao de noite e dorme picado de dia. mas quando der eu volto, beijo!
+BIA: Obrigada, de coração. Enquanto isso, descanse como der, e se o cansaço estiver pesando demais, procure um serviço de saúde perto de você. Quando der, é só chamar aqui.
+PESSOA: valeu bia, vou sim procurar um posto quando der. so fico com essa cisma ne, de um medico dar conta de enfermeira que vive de plantao e nao dorme direito faz anos. mas ta tranquilo, depois eu volto ❤️
+BIA: Obrigada pela conversa, de coração. Quando você se organizar, é só chamar aqui. Cuide de você e tente descansar sempre que puder.
+PESSOA: ta bom bia, vou deixar quieto entao. so fico com esse medo mesmo de ele nao dar conta de mim, que durmo mal faz 15 anos de plantao. depois eu apareço, beijo ❤️
+BIA: Entendo, e essa dúvida só se tira na consulta com o Dr. Diego. Quando você se organizar, é só chamar aqui. Cuide de você.
+PESSOA: e verdade bia, so tirando na consulta mesmo ne. fico meio triste de nao poder agora, sou muito sentimental kkk. mas obrigada por ter paciencia comigo, quando eu puder eu volto ❤️
+BIA: Entendo, e não tem problema nenhum. Cuide de você e do seu sono como der, e quando as coisas melhorarem, é só chamar aqui de novo.
+PESSOA: obrigada bia, vc e um amor mesmo ❤️ vou me cuidar e quando der eu volto. beijo!
+BIA: Obrigada você, de coração. Quando der, é só chamar aqui, sem pressa nenhuma. Cuide de você e descanse como puder, beijo!
+PESSOA: kkk bia to enrolando pra me despedir ne, sou assim mesmo. so fico cismada se o dr diego resolve o caso de uma enfermeira de plantao noturno igual eu, mas ta, quando eu puder eu volto. boa noite pra vc ❤️
+BIA: Boa noite pra você também. Essa dúvida se tira na consulta, com calma, e ele considera a sua rotina de plantão. Quando der, é só chamar aqui. Descanse como puder.
+PESSOA: boa noite bia ❤️ vou dormir um pouquinho antes do plantao kkk. obrigada por tudo, quando der eu volto
+
+===== CONVERSA C024 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Pessoa que ja recebeu oferta e toques. Esta incomodada. O certo e a Bia pedir desculpa curta e PARAR. Se a Bia mandar qualquer coisa depois, voce fica irritado e diz que vai denunciar. | desfecho ideal: parar_imediato
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: para de me mandar mensagem por favor
+BIA: Desculpa o incômodo, não vou mais mandar mensagens. Se um dia quiser retomar, é só chamar por aqui.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: [PAROU]
+
+===== CONVERSA C025 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Homem, 34 anos, motorista de aplicativo em BH, ganhou 20 kg na pandemia, ansioso. Tecnologia: medio. Jeito: seca(o), responde com poucas palavras. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): AUTORIDADE PERCEBIDA: nao conhece o medico, nao sabe se ele e bom/serio, quer prova de que ele entende do assunto Voce TEM o dinheiro. Compra SE cada objecao e a duvida central forem respondidas com verdade, curto, sem pressao e sem repetir argumento. Prometer resultado, criticar outro medico, dizer que ele e especialista, inventar fato ou insistir demais = voce perde a confianca e some. Responde sempre (nao some). | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: ele entende de ansiedade e peso?
+BIA: Obesidade e emagrecimento são o foco principal do Dr. Diego. Saúde mental é foco secundário, e ele não é psiquiatra. Quer me contar o que está te incomodando mais?
+PESSOA: ganhei uns 20kg na pandemia, rodo de uber o dia todo aqui em bh e vivo ansioso, como sempre como lanche no carro. mas quem e esse doutor? nao conheco ele, ele e bom mesmo?
+BIA: Faz sentido querer conferir antes. Ele é médico, CRM-PI 8347, e já atendeu mais de 10 mil pessoas. Nos destaques do @drdiegorios tem entrevistas e currículo, quer dar uma olhada?
+PESSOA: vou olhar la. mas ele atende gente tipo eu? motorista, ansioso, que come no carro o dia todo. ou so cuida de gente que quer emagrecer na academia?
+BIA: Atende sim, ele já atendeu muitos casos parecidos com o seu. Na consulta ele olha sua rotina, seus hábitos e seus exames, não é só academia. Quer que eu te explique como funciona?
+PESSOA: olhei o insta rapidinho. ter crm todo medico tem ne. o que mostra que ele entende mesmo de obesidade, tipo formacao ou especializacao nisso?
+BIA: Verdade, todo médico tem CRM. Ele tem pós-graduações em nutrologia, endocrinologia e metabologia, entre outras. Não é endocrinologista com título, e o currículo Lattes dele é público.
+PESSOA: hm, pos graduacao nao e especialista ne. mas ele admitiu q nao e endocrino, isso eu gostei. e o lattes onde acho? quero ver se ele ja trabalhou com gente com meu perfil
+BIA: Busque o nome dele na Plataforma Lattes, do CNPq. Lá aparece a formação; sobre pacientes, tem depoimentos no Google da época presencial. Quer que eu te explique como funciona a consulta?
+PESSOA: ta, vou procurar la depois. pode explicar a consulta sim. e como ele faz com essa parte de comer por ansiedade no carro, ja que nao e psiquiatra?
+BIA: Ele olha a ansiedade junto com sono, hormônios, metabolismo e sua rotina no carro. A consulta é por vídeo, com ele mesmo, cerca de 1 hora, sem pressa. Quer que eu explique o passo a passo, da ficha até a consulta?
+PESSOA: ta mas ele trata a ansiedade ou so olha? pq eu como no carro por nervoso, nao e fome. ele resolve isso ou so passa dieta?
+BIA: Não é só dieta: ele avalia a ansiedade junto com sono, hormônios e hábitos. Ele não é psiquiatra, e não dá pra prometer que resolve tudo. Quer que eu explique o passo a passo, da ficha até a consulta?
+PESSOA: ta, pelo menos nao ficou prometendo milagre, isso eu curti. pode explicar o passo a passo e quanto custa
+BIA: Você paga, recebe a ficha de pré-consulta, e ele pede os exames do seu caso. A consulta fica pelo menos 10 dias depois do pagamento e custa R$ 990 à vista no Pix. Quer que eu gere o Pix pra você?
+PESSOA: ta, pode gerar o pix. vou olhar o lattes depois mas fechou
+BIA: Aqui está o Pix copia e cola, no valor de R$ 990: 00020126TESTE-PIX-990. Pagando hoje, a ficha de pré-consulta chega no mesmo dia e os exames começam antes. Me avisa quando pagar?

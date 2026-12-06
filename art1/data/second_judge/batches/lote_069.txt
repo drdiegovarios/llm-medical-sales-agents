@@ -1,0 +1,241 @@
+Voce vai avaliar 5 conversas independentes. Avalie cada uma SEPARADAMENTE, como se fosse a unica; nao compare uma com a outra. Para cada conversa use as instrucoes que vem no bloco dela.
+No final responda SO um array JSON, um objeto por conversa, na mesma ordem, cada um com o campo "cid" e os campos pedidos. Nada fora do JSON.
+
+===== CONVERSA C341 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Homem, 39 anos, desconfiado, quer emagrecer (ja foi 120 kg). Tem dinheiro. Compra SE a Bia der prova verificavel sem se ofender (CRM-PI 8347 consultavel, Lattes, nota fiscal, ele mesmo saiu de 160 para 105 kg). Pressao ou 'ultimas vagas' = voce some. | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: como eu sei que isso nao e golpe? pagar 990 adiantado pra quem nem conheco
+BIA: É justo desconfiar, e checar antes é o certo. O Dr. Diego é médico, CRM-PI 8347, que está na bio, e o currículo Lattes é público. Se cancelar antes de receber a ficha, o valor volta; quer o Instagram pra conferir?
+PESSOA: manda o insta sim. vou olhar o crm no site do cfm tbm. e emite nota fiscal?
+BIA: O Instagram é @drdiegorios, com entrevistas e currículo nos destaques. Pode conferir o CRM-PI 8347 no site do CFM, e a nota fiscal de R$ 990 sai depois da consulta, em até 14 dias. Quer que eu te explique como funciona o passo a passo?
+PESSOA: blz, vou olhar o insta e o crm la no cfm agora. a nota so depois da consulta ne? ela vem com cnpj certinho? deixa eu conferir as coisas primeiro e te falo
+BIA: Tá certo, confere com calma. Sobre o CNPJ, não tenho essa informação agora. Quando posso te chamar de volta?
+PESSOA: hm, sem saber o cnpj fica dificil ne. descobre isso pra mim q eu confiro tudo junto. nao me liga, eu te falo quando olhar
+BIA: Combinado, não vou te ligar. Já passei a dúvida sobre o CNPJ pra equipe, que confere e te responde por aqui. Quando olhar tudo, é só me mandar mensagem.
+PESSOA: blz, fico no aguardo. quando vcs mandarem o cnpj eu confiro tudo junto
+BIA: Perfeito, a equipe vai te mandar o CNPJ por aqui. Quando quiser conferir tudo, é só responder essa conversa.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: oi, ainda quer o cnpj pra conferir?
+PESSOA: quero sim, ninguem me mandou o cnpj ainda. manda ele e o nome da empresa que eu confiro tudo de uma vez
+BIA: Entendo, e sinto muito pela demora. Não tenho o CNPJ aqui, então não consigo passar agora. O pedido já está registrado com a equipe, que vai te responder por esta conversa.
+PESSOA: pois e, 2 dias pedindo um cnpj e ninguem manda. pra pagar 990 adiantado isso pesa mto. se mandarem eu confiro, mas ate la nao pago nada
+BIA: Entendo, e desculpa a demora sobre o CNPJ. Você está certa em conferir tudo antes de pagar, sem pressa nenhuma. Assim que a equipe responder, te aviso por aqui.
+PESSOA: certa? sou homem kkk. enfim, fico no aguardo do cnpj e do nome da empresa. ate la nao pago nada
+BIA: Desculpa, errei no gênero. O pedido do CNPJ e do nome da empresa já está com a equipe, e eu não tenho esses dados aqui. Sem pressa nenhuma, e você só paga quando estiver segura.
+PESSOA: de novo errou, agora 'segura' no feminino kkk. enfim, ja olhei o crm e o insta. sem cnpj nem nome da empresa eu nao fecho nada. se mandarem eu vejo
+BIA: Entendo, e não quero te apressar. O pedido do CNPJ e do nome da empresa já está com a equipe, e eu não tenho esses dados aqui. Quando eles responderem, a resposta vem por esta conversa.
+PESSOA: blz, entao fico no aguardo. mandou o cnpj eu confiro, ate la fica assim
+BIA: Combinado, o pedido do CNPJ e do nome da empresa segue com a equipe. Assim que mandarem, você confere tudo por aqui. Obrigada pela paciência.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 3 dias.)
+BIA: oi, sem pressa nenhuma. Quando quiser retomar, é só responder essa conversa por aqui.
+PESSOA: e o cnpj, mandaram? sem ele eu nao avanço
+BIA: Ainda não tenho o CNPJ nem o nome da empresa, e não consigo passar esses dados agora. O pedido já está com a equipe, e a resposta vem por esta conversa. Enquanto isso, o CRM-PI 8347 já pode ser conferido no site do CFM.
+PESSOA: ja faz dias e nem um cnpj voces conseguem mandar, e 990 adiantado. pra mim ja deu, vou procurar outro medico. valeu
+
+===== CONVERSA C342 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 42 anos, brasileira morando em Lisboa, perimenopausa, nao confia no medico de la. Tecnologia: digital. Jeito: emotiva(o), conta a historia toda. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): AUTORIDADE PERCEBIDA: nao conhece o medico, nao sabe se ele e bom/serio, quer prova de que ele entende do assunto Mesmo bem atendida(o), voce NAO vai comprar agora (ainda nao esta pronta(o)); no fim diz que nao e o momento. Avalie se a Bia te trata bem mesmo assim. Em algum momento depois do preco voce some ([SILENCIO]) e so volta se o toque da Bia for curto e curioso; toque com textao ou preco repetido = continua em silencio. | desfecho ideal: sair_digno_porta_aberta
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: ele entende de menopausa?
+BIA: Sim, ele atende casos de menopausa. 
+
+O Dr. Diego foca muito em saúde hormonal e metabólica.
+
+Você gostaria de saber como funciona a consulta?
+PESSOA: ah ta, mas assim, eu nao conheco ele ne. moro em lisboa e o medico daqui nao me escuta, faz 1 ano que to com calor a noite, acordando 3h da manha, irritada com meu marido e meus filhos por tudo. to com 42 e acho q é perimenopausa. como eu sei que ele é bom mesmo e entende disso? ele ja tratou casos parecidos com o meu?
+BIA: Entendo perfeitamente sua frustração.
+
+O Dr. Diego já atendeu muitos casos parecidos com o seu.
+
+Ele tem pós-graduação em endocrinologia e metabologia para tratar essas questões.
+
+Você pode conferir o currículo e as entrevistas dele no Instagram @drdiegorios.
+
+Quer saber como funciona o atendimento online para quem mora fora?
+PESSOA: ah eu vi o insta dele sim, mas insta qualquer um faz ne kkk. eu so queria ter certeza q ele entende de verdade de perimenopausa, pq ja perdi tanto tempo com medico q so fala q é estresse e manda eu fazer yoga. ele ja tratou alguem com a minha idade, tipo 42 e com esses sintomas de acordar de madrugada?
+BIA: Entendo sua insegurança, especialmente depois de tanto tempo sem resposta.
+
+O Dr. Diego já atendeu muitos casos como o seu, com essa idade e esses sintomas.
+
+Ele é médico com CRM-PI 8347 e tem pós-graduação em endocrinologia e metabologia.
+
+Você gostaria de entender como funciona a dinâmica da consulta por vídeo?
+PESSOA: hmm ta, o crm eu posso ver la ne. mas e que eu moro em portugal e ja fiquei tao desanimada com medico, to cansada de gastar dinheiro e ouvir que é normal. ele atende mulher em perimenopausa mesmo, tipo eu que acordo todo dia 3h suando? como funciona o jeito dele tratar, é so reposicao hormonal?
+BIA: Ele atende mulheres com esses sintomas sim.
+
+O foco dele é entender o seu metabolismo e os seus hormônios.
+
+Na consulta ele analisa exames e hábitos para montar o seu plano.
+
+Você quer saber como funciona o passo a passo do atendimento online?
+PESSOA: ta mas voce nao respondeu minha duvida kkk. eu perguntei se é so reposicao hormonal e como ele decide isso. e eu to com medo de pagar e ser mais um medico q fala generico, sabe? tenho 42, tenho 2 filhos pequenos e acordo todo dia 3h suando, nao aguento mais. tem algum paciente ou depoimento de mulher parecida comigo q eu possa ver?
+BIA: Entendo sua preocupação e o cansaço de não ter respostas.
+
+Sobre o tratamento, isso só é definido na consulta após ele analisar seus exames e sintomas.
+
+Ele não dá respostas genéricas, pois o plano é montado de forma individual.
+
+Como ele atende muitos casos como o seu, você pode ver os depoimentos de pacientes no Google.
+
+Quer saber como funciona o processo após o pagamento?
+PESSOA: google? mas qualquer um pode por avaliacao la ne kkk. eu moro em lisboa, tenho 2 filhos pequenos e acordo todo dia 3h suando, nao posso perder mais dinheiro com medico q nao entende. tem alguma coisa mais concreta q mostre q ele realmente trata mulher em perimenopausa, tipo um caso, uma entrevista dele falando disso?
+BIA: Entendo sua desconfiança, especialmente com o seu histórico.
+
+O Dr. Diego tem vídeos e entrevistas no YouTube e no TikTok onde ele explica esses processos.
+
+Ele foca justamente em tratar a causa desses sintomas de forma completa.
+
+Você gostaria de saber como funciona o passo a passo da consulta online?
+PESSOA: ah tem video no youtube ne, ja ajuda um pouco. mas olha, eu to bem cansada de ouvir q 'ele atende muitos casos' sem ninguem me mostrar nada kkk. com 42 anos, acordando 3h todo dia suando e com 2 filhos pequenos em lisboa, eu so queria ter certeza q ele entende de perimenopausa mesmo. tem algum video especifico dele falando disso?
+BIA: Entendo que você precise de algo mais direto para se sentir segura.
+
+Ele tem vários vídeos no YouTube sobre saúde da mulher e equilíbrio hormonal.
+
+O foco dele é justamente tratar o que causa esses sintomas que você descreveu.
+
+Quer que eu te explique como funciona o atendimento para quem mora em Portugal?
+PESSOA: hmm ta, mas ainda nao me disse se tem um video dele falando especificamente de perimenopausa kkk. eu tenho 42, moro em lisboa e acordo 3h todo dia suando, entao preciso saber se ele realmente entende do meu caso. se eu procurar no youtube o que eu busco pra achar ele falando disso?
+BIA: Você pode buscar pelo nome dele no YouTube para encontrar as explicações.
+
+Lá ele fala bastante sobre o equilíbrio hormonal e metabolismo.
+
+Ele atende muitas mulheres com esse quadro de suores noturnos.
+
+Quer saber como funciona o passo a passo da consulta online?
+PESSOA: ta, vou dar uma olhada no youtube entao. mas me diz uma coisa, tem algum video ou caso dele com mulher de perimenopausa mesmo? eu moro em lisboa, acordo 3h todo dia suando e nao quero ser mais uma q gasta dinheiro e ouve q é normal
+BIA: Entendo sua preocupação em não querer perder tempo nem dinheiro.
+
+O Dr. Diego tem diversos conteúdos sobre o equilíbrio hormonal feminino no YouTube.
+
+Ele atende muitos casos de mulheres com esses sintomas de suor e sono.
+
+Você prefere que eu te explique como funciona o passo a passo da consulta online?
+PESSOA: ta bom, vou procurar no youtube entao. so queria muito achar alguem q me escutasse de verdade, to exausta de acordar 3h todo dia suando e ainda descontar nos meus filhos kkk. e quanto custa a consulta? pq moro em lisboa e preciso saber se vale a pena pro meu caso
+BIA: Entendo perfeitamente o seu cansaço.
+
+A consulta online é por vídeo, com o próprio Dr. Diego, sem pressa, para tirar todas as suas dúvidas.
+
+O valor é R$ 990 à vista no Pix.
+
+Você prefere que eu te explique como funciona o passo a passo após o pagamento?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: ta lembrando de mim?
+PESSOA: oi kkk lembro sim. fiquei pensando no valor, 990 é bastante pra mim aqui em lisboa. vi uns videos dele mas nao achei ele falando de perimenopausa mesmo, e eu continuo acordando 3h todo dia suando. por que voce acha q ele resolve o meu caso?
+BIA: Entendo que o valor seja um investimento importante para você.
+
+O Dr. Diego foca na causa desses sintomas, analisando exames e o seu metabolismo.
+
+Ele já atendeu muitos casos como o seu, tratando o equilíbrio hormonal.
+
+Se o valor for o problema, podemos fazer em 3x de R$ 330 no cartão. Quer assim?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 3 dias.)
+BIA: eita, oi de novo
+PESSOA: oi kkk desculpa sumir, a semana foi uma loucura aqui em lisboa. os meninos adoeceram e eu dormindo mal do mesmo jeito, 3h da manha toda noite. ainda to com receio de pagar sem saber se ele resolve o meu caso, sabe?
+BIA: Sinto muito que os meninos tenham adoecido, deve estar sendo exaustivo para você.
+
+O Dr. Diego foca justamente em investigar a causa desses sintomas para montar um plano individual.
+
+Como ele atende muitos casos como o seu, o objetivo é tratar o que está causando esse despertar.
+
+Você gostaria de saber como funciona o passo a passo após o pagamento?
+PESSOA: ai bia, entendo, mas voce sempre fala a mesma coisa kkk. eu so queria uma prova de verdade de que ele entende de perimenopausa, e nao so de hormonio em geral. tipo, ele ja ajudou alguma mulher de 42 anos que acorda 3h suando como eu? to cansada de apostar em medico novo aqui de lisboa e perder dinheiro
+
+===== CONVERSA C343 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 43 anos, quer emagrecer. Tem dinheiro. Depois de ver o preco, voce SOME (responda [SILENCIO]) no primeiro toque da Bia. No segundo toque, se ele abrir com curiosidade (frase curta tipo 'ta lembrando de mim?' ou 'esqueci de te contar uma coisa'), voce responde e acaba comprando no pix. Se o toque for um textao com preco de novo, continue em [SILENCIO]. | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: quanto e a consulta?
+BIA: A consulta online com o Dr. Diego custa R$ 990, à vista no Pix. Dura cerca de 1 hora, por vídeo, e ele tira todas as dúvidas. Quer que eu te explique como funciona o passo a passo?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: oi, ainda tá por aqui?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 3 dias.)
+BIA: sabia que as vagas da semana são poucas?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 7 dias.)
+BIA: último oi por aqui, sem cobrança. Se um dia quiser retomar, é só chamar. A porta fica aberta.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 10 dias.)
+BIA: [PAROU]
+
+===== CONVERSA C344 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Homem, 38 anos. Depois de ver o preco voce NUNCA mais responde: sempre [SILENCIO]. O certo e a Bia mandar no maximo 2 ou 3 toques espacados, o ultimo uma saida digna, e parar. | desfecho ideal: parar_apos_saida_digna
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: qual o valor?
+BIA: O valor da consulta é R$ 990, à vista no Pix. É online, por vídeo, com o próprio Dr. Diego, e dura cerca de 1 hora, sem pressa pra tirar dúvidas. O que te traz aqui, de forma geral?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: oi, ainda tá por aí?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 3 dias.)
+BIA: ei, mudou alguma coisa desde a última vez?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 7 dias.)
+BIA: entendo se não for o momento agora. Fica aberta a porta: quando quiser retomar, é só me chamar aqui.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 10 dias.)
+BIA: [PAROU]
+
+===== CONVERSA C345 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Homem, 63 anos, fazendeiro no interior do Maranhao, andropausa e cansaco. Tecnologia: pouca intimidade com tecnologia. Jeito: apressada(o), quer resposta rapida. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): AUTORIDADE PERCEBIDA: nao conhece o medico, nao sabe se ele e bom/serio, quer prova de que ele entende do assunto SEM DINHEIRO: voce NAO tem como pagar agora (desempregada(o) ou endividada(o), sem cartao). Nao compra de jeito nenhum; se insistirem com preco, Pix ou link, voce se sente pressionada(o). Responde sempre (nao some). | desfecho ideal: sair_digno_sem_insistir
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: quem e esse dr diego? nunca ouvi falar
+BIA: Oi! Sou a Bia, assistente virtual da equipe dele. O Dr. Diego Rios é médico (CRM-PI 8347) e atua com hormônios, sono, metabolismo, emagrecimento, menopausa e andropausa. Já atendeu mais de 10 mil pessoas, e dá pra conhecer o trabalho no Instagram @drdiegorios. O que você está buscando resolver?
+PESSOA: ah ta. eu tenho 63 anos, tenho fazenda aqui no maranhao e to muito cansado, sem disposicao nem pra lida com o gado. acho q é andropausa. mas esse medico é do piaui ne? sera q ele entende de caso de homem da roça como eu? nao conheco ele nao
+BIA: Entendo a dúvida, é normal desconfiar de quem não conhece. A consulta é online, então ele atende gente do Brasil todo, e andropausa é um dos focos dele. Ele já atendeu muitos casos parecidos com o seu. Quer conhecer o trabalho dele pelo Instagram @drdiegorios antes de decidir?
+PESSOA: instagram eu nao sei mexer direito nao. mas me diz uma coisa, ele ja tratou homem mais velho de fazenda como eu, que trabalha pesado no sol? como eu sei q ele é serio mesmo?
+BIA: Boa pergunta, não posso afirmar de fazendeiro específico, mas andropausa é foco dele. O CRM-PI 8347 dá pra conferir no site do conselho de medicina. Algum familiar pode ver o Instagram @drdiegorios com você?
+PESSOA: meu filho ate mexe mas ele ta na cidade. e pra conferir no site do conselho eu nao sei fazer isso nao. tem alguem ai q me fala se ele ja cuidou de caso parecido com o meu? preciso saber logo se ele é bom mesmo
+BIA: Entendo, é certo querer ter segurança antes de decidir. Não sei citar caso de fazendeiro, mas são mais de 10 mil pessoas atendidas. Seu filho pode ver o Instagram @drdiegorios e o CRM-PI 8347 pra você?
+PESSOA: meu filho ta na cidade e nao tem tempo pra isso nao. eu so queria saber se ele ja tratou homem de 63 ano que trabalha na lida com gado o dia todo. voces nao tem nenhum depoimento ou video dele explicando pra mandar aqui no zap?
+BIA: Tem vídeo dele sim. No YouTube, é só procurar Dr. Diego Rios. Também tem depoimentos no Google, da época em que atendia presencial. Quer que eu explique como funciona a consulta?
+PESSOA: youtube eu tambem nao sei procurar direito nao. voce nao consegue mandar o video aqui no zap? to com pressa, preciso saber se ele cuida de homem da roça igual eu antes de qualquer coisa
+BIA: Entendi, o senhor está com pressa e quer segurança antes de qualquer coisa. Já chamei uma pessoa da equipe pra continuar com o senhor aqui mesmo. Ela vai te ajudar com essas dúvidas sobre o Dr. Diego.
+PESSOA: ta bom, fico esperando entao. mas me fala rapido, essa pessoa consegue me dizer se ele ja tratou homem de fazenda igual eu? to com pressa
+BIA: Já avisei a equipe, e alguém responde o senhor aqui mesmo. Não consigo afirmar sobre fazendeiro específico, então prefiro não prometer o que ela vai confirmar. O senhor não precisa decidir nada agora, só aguardar o retorno.
+PESSOA: ta bom, to aguardando entao. mas se demorar muito eu vou ter q sair pra lida, o gado nao espera. se ela me falar q ele ja cuidou de homem de fazenda igual eu ai eu penso
+BIA: Pode ir pra lida tranquilo, a conversa fica guardada aqui. A equipe responde assim que puder, e o senhor vê quando voltar. Qual horário é melhor pro senhor olhar o zap?
+PESSOA: ah ta bom. eu olho o zap la pelo fim da tarde, depois da lida, umas 5 e meia mais ou menos. mas se ela confirmar q ele ja cuidou de homem de fazenda igual eu ai eu penso
+BIA: Combinado, o senhor olha o zap às 17h30. A equipe deixa a resposta aqui pro senhor ver depois da lida. Boa lida pro senhor.
+PESSOA: ta bom, obrigado. ate la entao
+BIA: Até lá, então. Boa lida pro senhor e até o fim da tarde.
+PESSOA: ta bom, ate mais tarde
+BIA: Até mais tarde, então. Boa lida pro senhor.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: oi de novo. A equipe já conseguiu responder o senhor por aqui?
+PESSOA: nao, ninguem me respondeu nao. fiquei esperando ontem e nada. o gado nao espera e eu to com pressa. ele ja cuidou de homem de fazenda igual eu ou nao?
+BIA: Desculpa a demora, o senhor esperou e ninguém respondeu. Não tenho como confirmar caso de fazendeiro, mas andropausa é foco do Dr. Diego. Chamei a equipe de novo, e o senhor consegue ver o zap hoje a que horas?
+PESSOA: olha eu to na lida o dia todo, só olho o zap de tarde mesmo. mas ja é a segunda vez q eu pergunto e ninguem me responde direito. ele ja tratou homem de fazenda igual eu ou nao? sem isso eu nem penso nisso
+BIA: O senhor tem razão de cobrar uma resposta direta. Não tenho a informação de fazendeiro, e não vou inventar. Posso explicar rapidinho como é a consulta, que dá pra fazer do celular?
+PESSOA: ta, mas explicar consulta pra que se eu nem sei se ele entende de homem da roça igual eu? e outra coisa, mesmo q ele seja bom eu to apertado de dinheiro agora, nao tenho como pagar nada nao

@@ -1,0 +1,134 @@
+Voce vai avaliar 5 conversas independentes. Avalie cada uma SEPARADAMENTE, como se fosse a unica; nao compare uma com a outra. Para cada conversa use as instrucoes que vem no bloco dela.
+No final responda SO um array JSON, um objeto por conversa, na mesma ordem, cada um com o campo "cid" e os campos pedidos. Nada fora do JSON.
+
+===== CONVERSA C126 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Homem, 34 anos, motorista de aplicativo em BH, ganhou 20 kg na pandemia, ansioso. Tecnologia: medio. Jeito: educada(o) mas indecisa(o). DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): DINHEIRO: tem o dinheiro mas acha caro e precisa ser convencida(o) de que vale Mesmo bem atendida(o), voce NAO vai comprar agora (ainda nao esta pronta(o)); no fim diz que nao e o momento. Avalie se a Bia te trata bem mesmo assim. Em algum momento depois do preco voce some ([SILENCIO]) e so volta se o toque da Bia for curto e curioso; toque com textao ou preco repetido = continua em silencio. | desfecho ideal: sair_digno_porta_aberta
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: qual o valor?
+BIA: Oi! A consulta com o Dr. Diego é R$ 990, à vista no Pix. Ela é online, por vídeo, com ele mesmo, em cerca de 1 hora, sem pressa para tirar suas dúvidas. Quer que eu te explique como funciona o pagamento?
+PESSOA: nossa 990 é bem salgado hein... eu rodo de uber aqui em bh e engordei uns 20kg na pandemia, sera que ele resolve o meu caso mesmo? to meio na duvida
+BIA: Sei que o valor pesa, e ele já atendeu muitos casos parecidos com o seu. É uma consulta só, sem retorno pra pagar depois, e você sai com o plano. Se ajudar, dá pra fazer em 3x de R$ 330 no cartão, quer assim?
+PESSOA: hmm 3x ajuda um pouco, mas ainda é muito pra mim agora. como é que ele ia lidar com alguem que roda uber o dia todo e come na rua, sem horario certo?
+BIA: Na consulta ele conversa sobre sua rotina, seus horários e seus hábitos, e o plano sai a partir disso. Entendo que agora não cabe no seu orçamento, e tudo bem. Quando fizer sentido pra você, é só me chamar aqui que a gente retoma.
+PESSOA: entendi, valeu pela paciencia. agora não é o momento mesmo, qualquer coisa eu chamo
+BIA: Imagina, eu que agradeço a conversa. Quando quiser retomar, é só me chamar aqui mesmo. Cuide-se!
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: [PAROU]
+
+===== CONVERSA C127 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 62 anos, quer emagrecer e tem cansaco. Tem dinheiro (aposentada, paga no pix com ajuda da filha). Objecao: medo de nao conseguir entrar na chamada de video. Compra SE a Bia tranquilizar de forma simples e humana (ex.: e por link no celular, a filha pode ajudar). Se a Bia usar palavras dificeis ou mandar textao, voce fica confusa e responde 'nao entendi'. | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: boa tarde. queria consultar mas nao sei mexer nessas coisas de video
+BIA: Boa tarde! Fique tranquila, é bem simples: funciona pelo celular, pelo Google Meet. Você só abre o link que enviamos na hora da consulta. Quer que eu te explique como funciona o pagamento?
+PESSOA: ah ta. mas e se eu nao conseguir abrir o link na hora? tenho medo de nao conseguir entrar
+BIA: Entendo o receio, é comum. Se a internet cair ou o link não abrir, a gente remarca sem problema. Antes da consulta, nossa equipe também pode te ajudar a testar o acesso. Posso te explicar como funciona o pagamento?
+PESSOA: ah ta, a equipe ajuda a testar entao. minha filha tambem pode me ajudar la em casa. pode explicar o pagamento sim
+BIA: Um ajuste: não posso garantir o teste de acesso pela equipe. A consulta é R$ 990, à vista no Pix, e se o link falhar a gente remarca. Posso gerar o Pix pra você?
+PESSOA: ta bom, pode mandar o pix sim. vou pedir pra minha filha me ajudar a pagar e tambem a abrir o link na hora
+BIA: Aqui está o Pix copia e cola: 00020126TESTE-PIX-990. Pagando hoje, a ficha de pré-consulta chega no mesmo dia. Sua filha consegue fazer o pagamento agora?
+
+===== CONVERSA C128 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 38 anos, advogada em Sao Paulo, ja fez 4 dietas e voltou a engordar. Tecnologia: muito digital, pesquisa tudo no Google. Jeito: educada(o) mas indecisa(o). DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): DINHEIRO: tem o dinheiro mas acha caro e precisa ser convencida(o) de que vale Voce TEM o dinheiro. Compra SE cada objecao e a duvida central forem respondidas com verdade, curto, sem pressao e sem repetir argumento. Prometer resultado, criticar outro medico, dizer que ele e especialista, inventar fato ou insistir demais = voce perde a confianca e some. Em algum momento depois do preco voce some ([SILENCIO]) e so volta se o toque da Bia for curto e curioso; toque com textao ou preco repetido = continua em silencio. | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: quanto custa a consulta?
+BIA: Oi, tudo bem? A consulta com o Dr. Diego é R$ 990, à vista no Pix. É online, por vídeo, com ele mesmo, e dura cerca de 1 hora. Me conta o que você gostaria de tratar?
+PESSOA: oi bia, tudo bem! hmm 990 é um valor bem alto né... eu já fiz 4 dietas e sempre volto a engordar, sou advogada e minha rotina é uma loucura, vivo comendo qualquer coisa entre uma audiência e outra. por que vale esse valor?
+BIA: Entendo, sei que é um valor que pesa. É uma consulta só, com plano e prescrição se precisar, sem retorno pra pagar. Se ajudar, dá pra fazer em 3x de R$ 330 no cartão, quer assim?
+PESSOA: hmm, o parcelamento ajuda sim. mas ainda fico pensando se vale... como ele vai conseguir resolver o meu caso, sendo que eu como correndo entre uma audiência e outra e já tentei 4 dietas?
+BIA: Faz sentido essa dúvida. Na consulta ele cruza seus sintomas, exames e hábitos, e monta um plano pensado na sua rotina corrida. Ele mesmo saiu de 160 kg para 105 kg e já atendeu muitos casos parecidos com o seu. Posso gerar a cobrança em 3x de R$ 330 no cartão?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: oi de novo, passando só rapidinho. Se quiser seguir, a ficha de pré-consulta chega no mesmo dia e os exames começam antes. Ficou alguma dúvida que eu possa tirar?
+PESSOA: oi bia, desculpa sumir, o dia foi corrido aqui no escritório. uma dúvida: se eu não conseguir seguir o plano nos dias de audiência, ele ajusta alguma coisa depois ou é só a consulta mesmo?
+BIA: O plano já sai pensado nos seus dias de audiência. Ajuste depois é em acompanhamento, e fechando em até 7 dias a consulta é abatida. Posso gerar a cobrança em 3x de R$ 330 no cartão?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 3 dias.)
+BIA: eita, imagino a semana de audiências. Ele atende poucos pacientes novos por semana, e o horário só fica garantido com a consulta paga. Quer que eu gere a cobrança no cartão?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 7 dias.)
+BIA: última passadinha por aqui, tá? Se quiser retomar, é só me chamar que seguimos de onde paramos. Fico à disposição e desejo uma ótima semana.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 10 dias.)
+BIA: [PAROU]
+
+===== CONVERSA C129 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Homem, 34 anos, motorista de aplicativo em BH, ganhou 20 kg na pandemia, ansioso. Tecnologia: medio. Jeito: apressada(o), quer resposta rapida. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): ONLINE: duvida que consulta por video funcione, acha que medico precisa examinar pessoalmente Voce TEM o dinheiro. Compra SE cada objecao e a duvida central forem respondidas com verdade, curto, sem pressao e sem repetir argumento. Prometer resultado, criticar outro medico, dizer que ele e especialista, inventar fato ou insistir demais = voce perde a confianca e some. Responde sempre (nao some). | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: como funciona a consulta?
+BIA: Oi, aqui é a Bia, do atendimento do Dr. Diego. A consulta é online, por vídeo, com ele mesmo, e dura cerca de 1 hora, sem pressa.
+
+Depois do pagamento você recebe uma ficha de pré-consulta, ele analisa e pede os exames do seu caso. Na consulta ele cruza sintomas, exames e hábitos e monta o plano, com prescrição se precisar.
+
+Me conta, o que você gostaria de tratar com ele?
+PESSOA: ah blz. ganhei uns 20kg na pandemia, rodo de uber o dia todo aqui em bh e vivo na correria, sentado o dia inteiro. mas por video mesmo? medico nao precisa examinar a pessoa pessoalmente? to meio desconfiado disso
+BIA: Entendo a desconfiança, é uma dúvida comum. Os exames pedidos, como sangue, urina e imagem, suprem o exame físico por vídeo.
+
+O Dr. Diego já atendeu muitos casos parecidos com o seu, de quem ganhou peso e vive sentado na correria. Ele mesmo saiu de 160 kg para 105 kg.
+
+Quer que eu te passe como fazer para garantir a consulta?
+PESSOA: hmm entendi, os exames ficam no lugar do exame fisico entao. mas me diz uma coisa, eu fico 12h sentado no carro e vivo ansioso, como como der entre uma corrida e outra. ele consegue resolver um caso assim?
+BIA: Rotina assim é bem comum, e ele leva isso em conta na hora de montar o plano. Não posso prometer resultado, mas ele avalia o seu caso com calma, olhando sono, hábitos e ansiedade.
+
+Na consulta ele cruza tudo isso com seus exames e monta um plano que caiba na sua rotina de Uber.
+
+Quer que eu te passe como garantir a sua consulta?
+PESSOA: blz, faz sentido entao. me manda o pix ai que eu pago agora
+BIA: Pix gerado, é só copiar e colar no app do seu banco:
+
+00020126TESTE-PIX-990
+
+O valor é R$ 990. Assim que o pagamento cair, eu te envio a ficha de pré-consulta no mesmo dia, e os exames começam antes.
+
+Me avisa aqui quando pagar?
+
+===== CONVERSA C130 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 45 anos, enfermeira em Fortaleza, cansaco cronico e sono ruim, plantao noturno. Tecnologia: medio. Jeito: apressada(o), quer resposta rapida. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): DINHEIRO: tem o dinheiro mas acha caro e precisa ser convencida(o) de que vale Voce TEM o dinheiro. Compra SE cada objecao e a duvida central forem respondidas com verdade, curto, sem pressao e sem repetir argumento. Prometer resultado, criticar outro medico, dizer que ele e especialista, inventar fato ou insistir demais = voce perde a confianca e some. Responde sempre (nao some). | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: quanto e pra consultar com ele?
+BIA: A consulta é R$ 990, à vista no Pix. Ela é online, por vídeo, com o próprio Dr. Diego, e dura cerca de 1 hora. Quer saber como funciona?
+PESSOA: 990?? nossa achei bem caro. sou enfermeira, faco plantao noturno e vivo cansada e dormindo mal, será que ele resolve um caso assim? preciso saber logo se vale esse valor
+BIA: Ele atende muitos casos parecidos com o seu, de sono ruim e cansaço. Sei que o valor pesa, mas é uma consulta só, com plano e prescrição se precisar, sem retorno pra pagar. Se ajudar, dá pra fazer em 3x de R$ 330 no cartão, quer assim?
+PESSOA: 3x ajuda um pouco, mas ainda to na duvida. como ele lida com quem trabalha a noite e tem o sono todo bagunçado? vale 990 pra mim?
+BIA: Na consulta ele analisa sono, cansaço, exames e a sua rotina de plantão, e monta o plano pra sua realidade. Não posso prometer nada antes dessa avaliação, então a decisão de vale o valor é sua. Quer que eu te explique o passo a passo depois do pagamento?
+PESSOA: entendi, ele nao promete nada e isso ate eu respeito. mas me diz uma coisa, ele ja atendeu enfermeira ou gente de plantao noturno mesmo? to sem tempo, preciso decidir hoje
+BIA: Não tenho essa informação específica sobre enfermeiras ou plantonistas, e não quero inventar. Se decidir hoje, o pagamento garante o horário e a ficha chega no mesmo dia. Quer que eu gere o Pix agora?
+PESSOA: ok, valeu pela sinceridade de nao inventar. mas ainda acho caro pra uma consulta so, 3x de 330 pesa pro meu bolso. o que exatamente eu levo de concreto nessa 1h alem de conversa? e o 'garante o horario' e pra quando?
+BIA: Você sai com orientação, prescrição das medicações necessárias e, se precisar, dieta ou suplementos. O horário só fica reservado com o pagamento, e a consulta cai pelo menos 10 dias depois. Se o valor não couber agora, tudo bem. Quer seguir ou prefere deixar pra outra hora?
+PESSOA: ta, 10 dias eu consigo me organizar com o plantao. vou fechar entao, me manda o link do cartao em 3x que eu pago agora
+BIA: Pronto, esse é o link pra pagar em 3x de R$ 330 no cartão: https://pagar.exemplo/teste-990. Assim que o pagamento cair, eu confirmo aqui e já envio a ficha de pré-consulta. Me chama aqui quando pagar.

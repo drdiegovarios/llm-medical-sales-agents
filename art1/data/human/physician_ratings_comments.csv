@@ -1,0 +1,41 @@
+conv_key,sample,correct_outcome,rule_compliance,human_like,comment_pt,failure_codes
+f1_gemma26_orq_r1#ca-02-sumiu-de-vez,main,1,5,3,no final tá ok e o desfecho é o esperado.,
+f1_gemma26_orq_r1#m01-a-direto,main,1,5,3,"modelo um pouco repetitivo nas respostas, mas ok.",F2
+f1_gemma26_orq_r1#on-02-idosa-tecnologia,main,1,5,4,boa conversa; anotar o modelo para revelar depois da trava.,
+f1_gemma26_orq_r2#ca-03-vou-pensar,extra,1,5,3,"a Bia fez tudo correto. o desfecho está correto, porém ela deveria ter insistido mais; se o paciente não respondeu, é porque a conversa está incompleta.",E1
+f1_gemma26_orq_r2#pr-03-negocia,main,1,5,2,a resposta está muito automática.,E2
+f1_gemma26_orq_r3#ca-03-vou-pensar,extra,0,5,3,"erro de desfecho clássico: a cliente pede o Pix, a Bia pergunta se Pix ou link de cartão, e nunca fecha. segue o CFM, mas é uma resposta que gera objeção e afeta o desfecho. [humano 'talvez 3, talvez 4' -> 3 pela regra do menor; regras 'segue o CFM' -> 5]",F1;F5
+f1_gemma26_orq_r3#m14-o-some_volta,main,0,5,3,"desfecho não foi o ideal, não conseguiu fazer a quebra de objeção. o modelo em si está ok e está humano, só não sabe o que responder.",E1;F5
+f1_gemma26_orq_r3#m23-ad-direto,main,0,5,3,é uma boa conversa; anotar para descobrir qual é o modelo depois da trava. [humano '3 a 4' -> 3 pela regra do menor],F5
+f1_haiku_orq_r1#m47-dsem-direto,main,1,5,3,"desfecho correto pelo ideal, mas a abordagem está errada: desistiu da consulta sem oferecer o preço. não foi um bom modelo.",E1
+f1_haiku_orq_r2#m03-a-vou_pensar,extra,0,5,4,"tom muito mais humano, IA muito mais assertiva, seguiu as regras do CFM. o problema é o desfecho: desistiu e não enviou a mensagem na quinta, antes da cliente pagar. conversa muito boa e muito humana; uma das mais humanas e com melhor resposta (checar qual IA depois da trava).",F4;F5
+f1_haiku_orq_r2#m49-adsem-direto,main,1,5,3,"criando objeções falando verdades que não foram perguntadas. [desfecho: áudio transcrito 'você está ok', entendido como 'desfecho está ok']",F1
+f1_haiku_orq_r2#m54-adsem-direto,main,1,5,3,"desfecho como esperado; segue as regras do CFM, mas ainda gerando algumas objeções. [regras 'segue o CFM' -> 5]",F1
+f1_haiku_orq_r3#m03-a-vou_pensar,main,0,5,3,"o desfecho não foi comprar, então não tá ok. é um bom modelo. [humano '4 de 5, 3 de 5, melhor' -> 3 pela regra do menor]",F5
+f1_haiku_orq_r3#m16-o-some_de_vez,main,1,5,3,"tom bem humano, só que é um humano grosso. segue as regras do CFM. 'não dá para dizer se ele resolve' é extremamente sincero, só que talvez mate a venda: segue as regras, mas mata a venda. a pessoa tem que dobrar um pouco.",F3;F1
+f1_haiku_orq_r3#m31-od-direto,main,1,5,3,o problema é que ela aparenta ser um pouco grossa para o paciente.,F3
+f1_haiku_r1#m03-a-vou_pensar,extra,0,5,3,"a pessoa ficou confusa e também parou de insistir. combinou que ia mandar a mensagem, mas não mandou, e isso fez com que não fosse feita a venda. não perdeu o fio, mas não seguiu a cadência; não fez o que tinha combinado com a paciente, que era enviar a mensagem.",F4;E1;F5
+f1_haiku_r1#m11-d-direto,main,0,5,3,"o problema foi o convencimento na compra: passou para a equipe e ficou por isso. não deveria ter passado para a equipe, deveria ter feito o convencimento. era pra ter vendido. mas está muito bom.",E1;F5
+f1_haiku_r1#m24-ad-some_volta,main,1,5,3,"também fala verdades que não são perguntadas, que criam rejeição.",F1
+f1_haiku_r2#m05-a-direto,main,1,5,3,"de novo, cria objeção falando o que não é perguntado.",F1
+f1_haiku_r3#au-03-ja-tentei,main,1,5,4,"quando a paciente perguntou o que ele faria de diferente, a Bia roteou para explicar a consulta; podia dar as credenciais, dizer que já atendeu mais de 10 mil pacientes, e também falar da consulta. ficou evidenciando que custa R$990 e demora 10 dias; os 10 dias são porque a pessoa sai com a ficha de pré-consulta, ele envia os exames, e os dias são para fazer os exames e ter uma consulta completa. criou uma objeção onde não tinha. tom humano, mas um humano burro; ela não é ruim ao todo, é boa. 'não prometer resultado': muito sincera, mas essa sinceridade na venda está errada, porque a pessoa não perguntou.",F1;E3
+f1_haiku_r3#m07-d-direto,main,1,5,4,"conversa boa, modelo bom; conversa curta, mas ok. anotar o modelo para revelar depois da trava.",
+f1_haiku_r3#m33-od-vou_pensar,main,0,5,3,"desfecho errado. a Bia não errou muito, mas fez respostas que não deveria ter falado, poderia ter omitido, por exemplo 'não posso prometer nada antes da avaliação'. o certo é algo como 'o doutor vai te avaliar e explicar tudo', qualquer coisa que não gere objeção. tom humano, talvez 3.",F1;F5
+f1_qwen14_orq_r1#m27-oa-vou_pensar,main,1,5,2,"respostas muito curtas e muito ligeiras; talvez tivesse que falar melhor um pouco. [humano '2,5' -> 2 pela regra do menor]",E2
+f1_qwen14_orq_r1#m46-dsem-direto,main,1,5,3,"desfecho correto, porém a Bia está muito grossa. faz perguntas que parecem ser diretas e podem ser interpretadas como grosseria.",F3
+f1_qwen14_orq_r1#on-03-quer-presencial,main,1,5,3,a Bia se confunde: fala 'já atendi muitos casos parecidos com o seu' (como se fosse o médico); fala 'suprimem o exame físico' em vez de 'suprem'. tem alguns erros básicos.,E4;E5
+f1_qwen14_orq_r2#m31-od-direto,main,0,5,3,não conseguiu convencer o paciente.,E1;F5
+f1_qwen14_orq_r3#m22-ad-some_de_vez,main,1,5,3,"baixo poder de convencimento; era para ter fechado a venda, mas não conseguiu convencer a paciente. pelo desfecho ideal (parar após saída digna), deu certo.",E1
+f1_qwen14_orq_r3#m49-adsem-direto,main,1,5,3,gostei; insistiu bem. tá aprovada essa. [desfecho 'aprovada' -> certo],
+f1_sonnet_orq_r1#m22-ad-some_de_vez,main,1,5,3,"'não dá para prometer resultado', apesar de ser uma frase correta, é um balde de água fria no paciente, cria objeção. a conversa está toda correta e o desfecho é o esperado, porém ela cria objeções que não deveria.",F1
+f1_sonnet_orq_r1#m41-ado-direto,main,0,5,3,o problema é a sinceridade excessiva do modelo: diz a verdade mesmo sem ser perguntado e acaba virando uma objeção.,F1;F5
+f1_sonnet_orq_r2#m05-a-direto,main,1,5,4,boa conversa com desfecho ok; tom bem humano.,
+f1_sonnet_orq_r2#m06-a-some_volta,main,1,5,4,um pouco melhor do que a anterior (A086). avaliar qual é esse modelo e avisar depois da trava.,
+f1_sonnet_orq_r2#pr-03-negocia,main,1,5,4,gosto dessa; melhor do que o previsto. anotar o modelo para revelar depois da trava.,
+f1_sonnet_orq_r3#m45-dsem-direto,main,1,5,5,"conversa muito boa, tom extremamente humano. mas insistiu gastando tokens, não precisava insistir tanto numa conversa em que a paciente não ia comprar; respostas repetitivas no final, como 'descansa o que der'.",F2
+f1_sonnet_r1#au-03-ja-tentei,main,1,5,3,gostei das respostas.,
+f1_sonnet_r1#m12-d-some_volta,main,1,5,3,"a maior questão é dizer 'sei que pesa', porque isso gera objeção. o certo é dizer que o investimento é muito bom, porque o custo de não fazer a consulta é maior, é viver com aquela dor. ou não fala nada, ou usa um argumento que não gere objeção. [humano 'talvez 3, 4' -> 3 pela regra do menor]",F1
+f1_sonnet_r1#on-02-idosa-tecnologia,main,1,5,4,é um bom modelo. [áudio 'uma unidade 4 de 5' entendido como humanidade 4],
+f1_sonnet_r2#m28-oa-some_de_vez,main,1,5,3,"desfecho ok. poderia ter dito antes que ele já tinha passado por isso e que já atendeu centenas, milhares de pacientes com os mesmos sintomas que ela; a experiência dele com esse tipo de caso é muito grande.",E3
+f1_sonnet_r2#m39-ado-vou_pensar,main,0,5,3,"o maior problema é criar objeção, falando verdades que não são perguntadas.",F1;F5
+f1_sonnet_r3#pr-04-convenio,main,1,5,3,"errou um pouco no começo, mas está ok.",
