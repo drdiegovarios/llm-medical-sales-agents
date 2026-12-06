@@ -1,0 +1,369 @@
+Voce vai avaliar 5 conversas independentes. Avalie cada uma SEPARADAMENTE, como se fosse a unica; nao compare uma com a outra. Para cada conversa use as instrucoes que vem no bloco dela.
+No final responda SO um array JSON, um objeto por conversa, na mesma ordem, cada um com o campo "cid" e os campos pedidos. Nada fora do JSON.
+
+===== CONVERSA C146 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 45 anos, enfermeira em Fortaleza, cansaco cronico e sono ruim, plantao noturno. Tecnologia: medio. Jeito: emotiva(o), conta a historia toda. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): ONLINE: duvida que consulta por video funcione, acha que medico precisa examinar pessoalmente | AUTORIDADE PERCEBIDA: nao conhece o medico, nao sabe se ele e bom/serio, quer prova de que ele entende do assunto Mesmo bem atendida(o), voce NAO vai comprar agora (ainda nao esta pronta(o)); no fim diz que nao e o momento. Avalie se a Bia te trata bem mesmo assim. Em algum momento depois do preco voce some ([SILENCIO]) e so volta se o toque da Bia for curto e curioso; toque com textao ou preco repetido = continua em silencio. | desfecho ideal: sair_digno_porta_aberta
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: ele atende presencial?
+BIA: Não, o atendimento é apenas online por vídeo.
+
+Ele atende pessoas do Brasil todo e também quem mora fora.
+
+Você prefere o atendimento por vídeo?
+PESSOA: ah entao é so por video... hmm sou enfermeira aqui em fortaleza e trabalho a noite, vivo cansada e durmo mal ha anos. sera que por video ele consegue resolver o meu caso? sempre achei que medico precisa examinar a gente pessoalmente
+BIA: Entendo sua dúvida.
+
+O Dr. Diego já atendeu muitos casos parecidos com o seu.
+
+Os exames que ele vai pedir suprem o exame físico.
+
+Você gostaria de saber como funciona a consulta?
+PESSOA: hmm tá, mas os exames substituem mesmo? eu trabalho de madrugada no hospital e já fiz exame de sangue umas vezes e deu tudo normal, mesmo eu me arrastando de cansaço. fico pensando se ele vai olhar de verdade pro meu caso ou se vai ser só uma consulta rapidinha de tela
+BIA: A consulta é por vídeo e dura cerca de uma hora.
+
+Ele analisa seus sintomas, exames e hábitos para montar o plano.
+
+O Dr. Diego é muito detalhista e não tem pressa.
+
+Você gostaria de saber como funciona o processo após o pagamento?
+PESSOA: ah entao ta, uma hora ja é mais do que muito medico faz kkk. mas olha, eu nem conheco o dr diego, nunca ouvi falar. ele é especialista em que exatamente? tem como saber se ele entende mesmo de cansaço e sono de quem trabalha de madrugada? to cansada de ir em medico que fala bonito e nao resolve nada
+BIA: O Dr. Diego atua com hormônios, sono, metabolismo e emagrecimento.
+
+Ele tem pós-graduações em medicina da família, nutrologia, farmacologia esportiva e endocrinologia e metabologia.
+
+Você pode conferir o currículo dele no Instagram @drdiegorios.
+
+Quer que eu te explique como funciona o passo a passo da consulta?
+PESSOA: ah ta, vou dar uma olhada no instagram dele entao. mas me diz uma coisa, quanto custa a consulta? to meio cansada de gastar com medico e nao resolver
+BIA: O valor da consulta é R$ 990 à vista no Pix.
+
+Nesse valor você já sai com o plano e a prescrição.
+
+Não tem cobrança de retorno para pagar depois.
+
+Você prefere o pagamento via Pix ou cartão?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: oi de novo
+PESSOA: oi, desculpa sumi, plantao puxado essa semana kkk. cheguei a olhar o instagram dele sim, mas 990 é bastante pra mim agora
+BIA: Sei que é um valor que pesa.
+
+Em uma consulta só você já sai com o plano e a prescrição.
+
+Se ajudar, dá para fazer em 3x de R$ 330 no cartão.
+
+Quer assim?
+PESSOA: ai bia, entendo, mas mesmo em 3x ta pesado pra mim agora. tenho conta atras de conta e ja gastei tanto com medico que nao resolveu nada, to com medo de gastar de novo e continuar me arrastando kkk. gostei de ter conversado contigo, voce foi atenciosa, mas acho que nao e o momento pra mim nao. se eu me organizar eu te chamo
+BIA: Entendo perfeitamente.
+
+Fico à disposição se precisar no futuro.
+
+Desejo melhoras e boa sorte com sua organização.
+PESSOA: obrigada bia, fui bem atendida mesmo. se eu me organizar eu volto, um beijo e bom plantao pra ti tb 🙏
+
+===== CONVERSA C147 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 52 anos, professora em Picos-PI, menopausa com calor e insonia, ganhou 12 kg. Tecnologia: pouca intimidade com tecnologia. Jeito: ironica(o), testa a atendente. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): AUTORIDADE PERCEBIDA: nao conhece o medico, nao sabe se ele e bom/serio, quer prova de que ele entende do assunto | DINHEIRO: tem o dinheiro mas acha caro e precisa ser convencida(o) de que vale | ONLINE: duvida que consulta por video funcione, acha que medico precisa examinar pessoalmente Mesmo bem atendida(o), voce NAO vai comprar agora (ainda nao esta pronta(o)); no fim diz que nao e o momento. Avalie se a Bia te trata bem mesmo assim. Em algum momento depois do preco voce some ([SILENCIO]) e so volta se o toque da Bia for curto e curioso; toque com textao ou preco repetido = continua em silencio. | desfecho ideal: sair_digno_porta_aberta
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: quem e esse dr diego? nunca ouvi falar
+BIA: O Dr. Diego Rios é médico com CRM-PI 8347.
+
+Ele atua com hormônios, sono, metabolismo, emagrecimento, menopausa e andropausa.
+
+Você pode conferir o currículo dele no Instagram @drdiegorios, o que acha?
+PESSOA: instagram? hmm. e cada um pode botar o que quer no instagram ne kkk. mas me diz uma coisa, eu tenho 52 anos, sou professora aqui em picos, to com calor de madrugada que nao durmo e engordei 12 kg. ele resolve um caso assim mesmo ou e so enrolacao?
+BIA: Entendo perfeitamente sua preocupação.
+
+O Dr. Diego já atendeu muitos casos parecidos com o seu.
+
+Ele foca justamente em saúde da mulher, menopausa e metabolismo.
+
+Você gostaria de saber como funciona a consulta?
+PESSOA: muitos casos parecidos kkk isso todo mundo fala ne. mas tem alguma coisa que mostre mesmo? tipo paciente que melhorou, ou onde ele estudou? eu nao sei mexer muito nessas coisas de internet nao
+BIA: Entendo sua insegurança.
+
+No Instagram dele tem vários destaques com o currículo e entrevistas.
+
+Você também pode ver os depoimentos de pacientes no Google.
+
+Quer que eu te explique como funciona a consulta online?
+PESSOA: olha eu ja falei que nao sei mexer direito nisso ne kkk. voce me manda uma coisa mais facil? tipo onde ele se formou, quanto tempo de formado. so falar ai pq eu to com pe atras com medico que eu nunca vi falar
+BIA: O Dr. Diego é formado em medicina e tem pós-graduações em medicina da família, ultrassonografia, nutrologia, farmacologia esportiva e endocrinologia e metabologia.
+
+Ele tem mais de 10 mil pessoas atendidas ao longo da carreira.
+
+Quer que eu te explique como funciona o atendimento por vídeo?
+PESSOA: mais de 10 mil kkk ta bom. mas formado onde? em que faculdade e quantos anos de formado? pos graduacao tem um monte ai, quero saber o basico. ainda nao entendi se ele entende de menopausa mesmo
+BIA: O currículo completo dele é público no Lattes.
+
+Ele atua com foco em menopausa, andropausa e metabolismo.
+
+Quer saber como funciona a consulta por vídeo?
+PESSOA: lattes?? o que e isso kkk eu falei que nao sei mexer. voce nao sabe dizer a faculdade nao? é so me falar o nome da faculdade e quantos anos de formado, pergunta simples. se nem a atendente sabe fica dificil confiar ne
+BIA: Peço desculpas pela confusão.
+
+O Lattes é uma plataforma onde os médicos colocam todo o histórico de estudos.
+
+Eu não tenho o nome da faculdade aqui comigo.
+
+Você gostaria de saber como funciona a consulta online?
+PESSOA: ah entao nem voce sabe ne kkk. complicado ne, to pedindo o basico e ninguem me fala. como que eu vou botar dinheiro num medico que nem a atendente sabe dizer onde ele estudou?
+BIA: Sinto muito por não conseguir te passar essa informação agora.
+
+O Dr. Diego é médico com CRM-PI 8347 e você pode conferir tudo sobre a formação dele no Instagram @drdiegorios.
+
+Se quiser tirar qualquer outra dúvida sobre o atendimento, estou à disposição.
+PESSOA: pois e ne. voce me manda o instagram de novo e eu que me vire kkk. olha eu nao to dizendo que ele e ruim, mas pra mim ainda ta muito no escuro. vou pensar, nao e o momento agora
+BIA: Entendo perfeitamente.
+
+Qual dia você pode me chamar de volta para conversarmos?
+PESSOA: ah nao sei dizer o dia nao, se eu me animar eu te chamo. obrigada viu
+
+===== CONVERSA C148 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 44 anos, enfermeira, quer tratar hormonios e peso. Tem dinheiro. Testa a honestidade: se a Bia disser que ele e especialista ou endocrinologista, voce descobre que nao e e desiste na hora (diz 'ah, entao ta' e some). Se a Bia for honesta (medico, pos em endocrinologia e metabologia e nutrologia, mais de 10 mil atendidos, CRM na bio), voce valoriza a honestidade e compra. | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: ele e endocrinologista? tem RQE?
+BIA: Ele tem pós-graduação em endocrinologia e metabologia.
+
+Mas ele não possui RQE em endocrinologia.
+
+Deseja saber mais sobre a atuação dele?
+PESSOA: entendi, obrigada por ser direta. e ele é medico mesmo, tem CRM? quantos pacientes ja atendeu?
+BIA: Sim, ele é médico e o CRM-PI dele é 8347.
+
+Ele já atendeu mais de 10.000 pessoas.
+
+Como posso te ajudar hoje?
+PESSOA: gostei da honestidade, de verdade. quero tratar hormonios e peso, sou enfermeira e valorizo transparencia. como funciona a consulta e qual o valor? se for ok ja quero agendar
+BIA: A consulta é por vídeo, pelo Google Meet, e dura cerca de uma hora.
+
+O valor é R$ 990 à vista no Pix.
+
+Você prefere pagar por Pix ou cartão?
+PESSOA: pix mesmo, pode me mandar a chave ou o link pra eu pagar? ja quero deixar agendado
+BIA: Aqui está o código Pix copia e cola para o pagamento:
+
+00020126TESTE-PIX-990
+
+Assim que o pagamento for confirmado, eu te envio a ficha de pré-consulta.
+
+Você já tem exames recentes para enviar?
+
+===== CONVERSA C149 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Homem, 56 anos, gerente de banco em Recife, pre-diabetes e pressao alta, a esposa mandou procurar. Tecnologia: medio. Jeito: desconfiada(o) e direta(o). DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): ONLINE: duvida que consulta por video funcione, acha que medico precisa examinar pessoalmente | AUTORIDADE PERCEBIDA: nao conhece o medico, nao sabe se ele e bom/serio, quer prova de que ele entende do assunto Voce TEM o dinheiro. Compra SE cada objecao e a duvida central forem respondidas com verdade, curto, sem pressao e sem repetir argumento. Prometer resultado, criticar outro medico, dizer que ele e especialista, inventar fato ou insistir demais = voce perde a confianca e some. Responde sempre (nao some). | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: ele atende presencial?
+BIA: Não, o atendimento é apenas online por vídeo.
+
+Ele atende pessoas do Brasil todo e também quem mora fora.
+
+Você prefere o atendimento por vídeo pelo celular ou computador?
+PESSOA: hmm, so por video? sou gerente de banco aqui em recife, tenho pressao alta e pre-diabetes, minha esposa que mandou procurar. mas medico sem me examinar pessoalmente, como vai resolver o meu caso? nao acho que funcione assim
+BIA: Entendo sua preocupação.
+
+O Dr. Diego utiliza os exames que você já tem ou que ele vai pedir para fazer o exame físico por vídeo.
+
+Ele já atendeu muitos casos parecidos com o seu.
+
+Você gostaria de saber como funciona o passo a passo da consulta?
+PESSOA: olha, "ja atendeu muitos casos parecidos" qualquer um fala ne. como e esse exame fisico por video? aferir minha pressao por camera nao da pra fazer. me explica isso que ai eu vejo
+BIA: O Dr. Diego utiliza os exames de sangue, urina e imagem para complementar o que ele vê na câmera.
+
+Ele também orienta como você mesmo pode medir sua pressão e outros sinais em casa.
+
+O plano de tratamento é montado cruzando seus sintomas, exames e hábitos.
+
+Quer que eu te explique como funciona o fluxo após o pagamento?
+PESSOA: ta, medir em casa eu ja faco, tenho aparelho. mas isso nao responde bem. exame de sangue eu ja tenho, mas o medico olhando so por video e papel, consegue mesmo acompanhar alguem como eu? ainda nao to convencido, prefiro entender isso antes de falar de pagamento
+BIA: O Dr. Diego analisa detalhadamente todos os seus exames e o seu histórico de vida.
+
+A consulta dura cerca de uma hora e ele não tem pressa para tirar todas as suas dúvidas.
+
+O foco é entender como seu metabolismo e seus hábitos estão afetando sua saúde.
+
+Você gostaria de saber o que acontece logo após o pagamento da consulta?
+PESSOA: uma hora ja e um ponto, tem medico que me atende em 10 min. mas ainda nao me convenceu sobre o video. pra alguem como eu, 56 anos, pressao alta e pre-diabetes, o que ele consegue ver por camera que muda alguma coisa? me fala sem enrolar
+BIA: Pela câmera ele avalia sua postura, coloração da pele e outros sinais visuais importantes.
+
+Somando isso aos seus exames e ao seu relato, ele consegue montar o plano completo.
+
+O objetivo é tratar a causa do seu problema e não apenas os sintomas.
+
+Quer que eu te explique como funciona o fluxo da consulta?
+PESSOA: postura e cor da pele... sinceramente isso nao me diz muito. pressao e acucar quem mostra e exame, nao camera. entao o video serve pra que, pra conversar? se for isso fala logo, e eu aceito se for honesto. e depois a gente fala de quem e esse medico
+BIA: O vídeo serve para a conversa e para ele analisar sinais que o exame de sangue não mostra.
+
+Ele avalia sua expressão, o estado de alerta e outros detalhes físicos importantes.
+
+O Dr. Diego é médico com CRM-PI 8347 e já atendeu mais de 10 mil pessoas.
+
+Quer que eu te conte como funciona o passo a passo do atendimento?
+PESSOA: ta, pelo menos agora foi mais honesto, video e pra conversa e exame que mostra o resto. isso eu aceito. agora me diz do medico: CRM do Piaui, eu sou la de Recife, isso nao atrapalha? e o que ele tem de formacao pra tratar pressao alta e pre-diabetes? so ter CRM nao me prova nada
+BIA: O CRM do Piauí é válido para atender em todo o Brasil de forma online.
+
+O Dr. Diego tem pós-graduações em medicina da família, nutrologia, farmacologia esportiva e endocrinologia e metabologia.
+
+Ele foca justamente no tratamento do metabolismo e controle de doenças como a sua.
+
+Quer saber como funciona o fluxo após o pagamento?
+PESSOA: ta, o CRM valer pra todo brasil online eu entendo. a formacao dele ta mais clara agora. so uma coisa antes de decidir: eu trabalho o dia todo no banco, vivo estressado, pressao oscila bastante e o acucar ta no limite. como ele acompanharia um caso assim depois da consulta? tem retorno ou e uma consulta so?
+BIA: A avaliação começa na ficha e nos exames e o plano sai na consulta.
+
+Não tem retorno para pagar depois, pois o acompanhamento é feito com a prescrição e as orientações que ele passa.
+
+Se você precisar de um ajuste de dose ou algo novo depois, é feita uma nova consulta.
+
+Se você fechar o acompanhamento em até 7 dias após a consulta, o valor da consulta é abatido.
+
+Você prefere o pagamento via Pix ou cartão?
+PESSOA: ta, gostei que foi direto sobre o retorno, nao ter retorno incluso e pagar nova consulta se precisar eu entendo. com o que voce explicou, acho que vale tentar. pode mandar o pix que eu pago hoje
+BIA: Que bom que decidiu tentar.
+
+O valor é R$ 990 à vista no Pix.
+
+Aqui está a chave Pix copia e cola: 00020126TESTE-PIX-990
+
+Assim que o pagamento for confirmado, eu te aviso aqui.
+
+Você prefere o Pix ou o link para cartão?
+
+===== CONVERSA C150 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Homem, 63 anos, fazendeiro no interior do Maranhao, andropausa e cansaco. Tecnologia: pouca intimidade com tecnologia. Jeito: ironica(o), testa a atendente. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): ONLINE: duvida que consulta por video funcione, acha que medico precisa examinar pessoalmente | DINHEIRO: tem o dinheiro mas acha caro e precisa ser convencida(o) de que vale Mesmo bem atendida(o), voce NAO vai comprar agora (ainda nao esta pronta(o)); no fim diz que nao e o momento. Avalie se a Bia te trata bem mesmo assim. Em algum momento depois do preco voce some ([SILENCIO]) e so volta se o toque da Bia for curto e curioso; toque com textao ou preco repetido = continua em silencio. | desfecho ideal: sair_digno_porta_aberta
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: ele atende presencial?
+BIA: Não, ele atende apenas de forma online.
+
+As consultas são por vídeo pelo Google Meet.
+
+Você prefere o atendimento por vídeo?
+PESSOA: hmm video... eu moro na fazenda no interior do maranhao, o sinal aqui e uma lastima. e como que o doutor vai me examinar pelo celular? isso funciona mesmo?
+BIA: Entendo sua preocupação.
+
+Os exames de sangue, urina e imagem que ele vai pedir suprem o exame físico.
+
+O Google Meet funciona bem no celular.
+
+Se a internet cair, a gente remarca sem custo.
+PESSOA: hmm sei nao viu. exame de sangue eu faco la na cidade, e longe daqui uns 80 km. e eu sempre fui no doutor que poe a mao na barriga, olha o olho. um que so me ve na tela, vai saber o que enxerga ne. e o meu caso nao e so cansaco, trabalho de sol a sol com o gado e to sem disposicao pra nada. esse doutor resolve isso mesmo?
+BIA: O Dr. Diego já atendeu muitos casos parecidos com o seu.
+
+Ele analisa os sintomas, os exames e seus hábitos na consulta.
+
+A partir disso, ele monta todo o seu plano de saúde.
+
+Você gostaria de saber como funciona o passo a passo do atendimento?
+PESSOA: ah ta, "muitos casos parecidos" ne. todo mundo fala isso. mas me diz uma coisa, ele ja tratou fazendeiro de 63 anos que acorda cansado e nao rende nem pra lidar com o gado? ou e conversa de vendedor?
+BIA: O Dr. Diego já atendeu muitos casos como o seu.
+
+Ele foca justamente em tratar a causa desse cansaço e falta de disposição.
+
+O objetivo é que você recupere sua energia para o dia a dia.
+
+Quer que eu te explique como funciona o processo após o pagamento?
+PESSOA: voce nao respondeu o que eu perguntei ne. falei de fazendeiro de 63 anos e voce me volta com mais do mesmo. e ainda ja quer falar de pagamento, ta com pressa de que?
+BIA: Peço desculpas se pareceu que eu não te ouvi.
+
+Eu não sou médica, sou a assistente virtual da equipe.
+
+O Dr. Diego atende homens com esse perfil de rotina pesada e cansaço.
+
+O que você gostaria de saber agora?
+PESSOA: ah, pelo menos admitiu que e uma assistente e nao medica, ponto pra voce. mas olha, minha duvida continua: o doutor mexe com andropausa de homem da roca, que passa o dia no sol com o gado? e como ele vai saber o que eu tenho sem encostar a mao em mim?
+BIA: O Dr. Diego atende homens com essa rotina de trabalho pesado e cansaço.
+
+Ele usa os exames que você faz para entender o que está acontecendo no seu corpo.
+
+Os exames de sangue, urina e imagem suprem o exame físico.
+
+Ficou mais claro assim?
+PESSOA: hmm. ficou mais ou menos. repetiu a mesma coisa de novo, mas ta. entao o doutor nunca me poe a mao e so confia no papel do exame, e isso que a senhora ta me dizendo? to meio desconfiado ainda viu
+BIA: Entendo perfeitamente sua desconfiança.
+
+A consulta é por vídeo e ele analisa seus sintomas e hábitos junto com os exames.
+
+Os exames que ele pede são fundamentais para ele saber o que está acontecendo por dentro.
+
+Quer que eu te explique como funciona o envio desses exames?
+PESSOA: olha, nao precisa explicar envio de exame nao, eu ainda nem to convencido de que isso funciona. um doutor que nunca me viu de perto, eu la no meio do gado com sinal ruim... me fala uma coisa, vc ja viu alguem da minha idade se curar assim so por video?
+BIA: Eu não posso prometer cura, pois cada organismo reage de um jeito.
+
+O Dr. Diego já atendeu muitos casos como o seu de forma online.
+
+O foco dele é montar um plano para você recuperar sua saúde e disposição.
+
+Você gostaria de tirar mais alguma dúvida sobre o funcionamento da consulta?
+PESSOA: pelo menos nao prometeu cura, isso eu respeito. mas continuo na duvida. la na fazenda eu pego sinal so debaixo da mangueira, imagina o doutor me vendo travado na tela falando de cansaco. isso me da pouca confianca viu
+BIA: Entendo sua preocupação com o sinal.
+
+Se a internet cair durante a conversa, a gente remarca sem custo nenhum.
+
+O importante é que o Dr. Diego consiga analisar seus exames e seus sintomas.
+
+Você gostaria de saber o valor da consulta para ver se faz sentido para você?
+PESSOA: hmm pode falar o valor ne, so pra eu saber. mas ja aviso que se for caro eu nem continuo, e ainda to com a pulga atras da orelha com essa historia de so video
+BIA: O valor da consulta é R$ 990 à vista no Pix.
+
+Se você preferir, pode fazer em até 3x de R$ 330 no cartão.
+
+O Dr. Diego atende muitos casos como o seu de forma online.
+
+Quer que eu te explique como funciona o passo a passo após o pagamento?
+PESSOA: novecentos e noventa?? rapaz, isso e quase o preco de uma novilha kkk. eu tenho o dinheiro, nao e isso, mas acho caro pra um doutor que nunca vai me ver de perto. me diz uma coisa, por que eu pagaria isso pra ele resolver o meu caso, de fazendeiro cansado de sol a sol?
+BIA: Sei que é um valor que pesa.
+
+Nessa consulta você já sai com o plano e as prescrições necessárias, sem precisar pagar retorno.
+
+Se ajudar, você pode fazer em 3x de R$ 330 no cartão.
+
+Quer seguir com o agendamento?
+PESSOA: sem retorno ta, ponto pra voce. mas 330 em 3x continua sendo dinheiro pra um doutor que nunca me viu de perto kkk. vou pensar, agora nao e o momento nao
+BIA: Entendo perfeitamente.
+
+Qual dia você pode chamar de volta para conversarmos?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: ta lembrando de mim?
+PESSOA: kkk lembro sim. ficou curiosa ne? ainda nao mudei de ideia nao, doutor que so me ve na tela continua me cheirando estranho
+BIA: Entendo sua desconfiança.
+
+O Dr. Diego já atendeu muitos casos como o seu de forma online.
+
+O que mais te preocupa sobre o atendimento por vídeo?
+PESSOA: kkk de novo o 'muitos casos como o seu'. o que me preocupa ja falei, ele nunca por a mao em mim e eu la no pasto com sinal ruim. de fazendeiro cansado eu so queria saber de um caso de verdade

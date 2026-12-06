@@ -1,0 +1,61 @@
+data_utc=2026-12-05T01:08:34Z
+commit=b422ab69d86666715884cd582c0a37bc8fff4648
+llama_cpp=b12977
+ollama=Warning: client version is 0.40.18
+power_limit=150.00 W
+reuso: celula q4_0+llama.cpp = f1_gemma26_orq (artigo 1)
+gemma-4-26B-A4B-it-qat-UD-Q4_K_XL.gguf cfg=[-ngl 99 --n-cpu-moe 4 -np 3 -c 18432] 
+== gemma26q4
+  Model
+    architecture        gemma4             
+    parameters          25.2B              
+    context length      262144             
+    embedding length    2816               
+    quantization        Q4_0               
+    renderer            gemma4-large       
+    parser              gemma4             
+    template source     renderer_parser    
+
+  Capabilities
+    completion     
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Parameters
+    stop    "<turn|>"    
+
+stop                           "<turn|>"
+NAME                ID              SIZE     PROCESSOR    CONTEXT    RUNNER      UNTIL   
+gemma26q4:latest    dc4f51bfe3f5    14 GB    100% GPU     16384      llamacpp    Forever    
+== gemma26ud
+  Model
+    architecture        gemma4             
+    parameters          25.2B              
+    context length      262144             
+    embedding length    2816               
+    quantization        Q4_0               
+    renderer            gemma4-large       
+    parser              gemma4             
+    template source     renderer_parser    
+
+  Capabilities
+    completion     
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Parameters
+    stop    "<turn|>"    
+
+stop                           "<turn|>"
+NAME                ID              SIZE     PROCESSOR    CONTEXT    RUNNER      UNTIL   
+gemma26ud:latest    4c330e28581d    14 GB    100% GPU     16384      llamacpp    Forever    
+gemma-4-26B-A4B-it-qat-UD-Q4_K_XL.gguf cfg=[-ngl 99 --n-cpu-moe 6 -np 3 -c 18432 --spec-type draft-mtp -md /home/diego/modelos_teste/mtp-gemma-4-26B-A4B-it.gguf --spec-draft-n-max 4] 
+ventoinha 2026-12-06T02:32:05Z: curva agressiva ligada antes do artigo 3 v2 (todas as celulas llama.cpp refeitas com ela).
+v2 2026-12-06T03:45:45Z commit=b422ab69d86666715884cd582c0a37bc8fff4648: celulas llama.cpp refeitas 100% na GPU (antes --n-cpu-moe 4/6 sem necessidade; Ollama carregou 100% na GPU, entao H4 ficava confundida). Decisao Dr. Diego 06/12. Nova celula a3_q4_cpp substitui o reuso de f1_gemma26_orq. Rodadas antigas em /home/diego/teste_venda/quarentena_a3_offload_0612 (sensibilidade). Vigia 5 s, pausa 80, retoma 72, aborta 86 (curva de ventoinha agressiva; Dr. Diego 06/12); pausa congela tambem o llama-server. Guarda de limite do CLI por sonda (harness do artigo 1 nao detecta limite).
+gemma-4-26B-A4B-it-qat-q4_0.gguf cfg=[-ngl 99 -np 3 -c 18432] 
+gemma-4-26B-A4B-it-qat-UD-Q4_K_XL.gguf cfg=[-ngl 99 -np 3 -c 18432] 
+gemma-4-26B-A4B-it-qat-UD-Q4_K_XL.gguf cfg=[-ngl 99 -np 3 -c 18432 --spec-type draft-mtp -md /home/diego/modelos_teste/mtp-gemma-4-26B-A4B-it.gguf --spec-draft-n-max 4] 
