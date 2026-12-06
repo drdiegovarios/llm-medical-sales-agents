@@ -147,18 +147,18 @@ Gerado por analisa.py junto com o .tex. Percentuais e pontos percentuais vem sem
 | `\RaTresConcIntra` | concordancia bruta intra-avaliador no desfecho (%) | `n/d` |
 | `\RaTresKappaQIntraRegras` | kappa ponderado quadratico intra-avaliador, regras | `n/d` |
 | `\RaTresKappaQIntraHumano` | kappa ponderado quadratico intra-avaliador, humanizacao | `n/d` |
-| `\RaTresNJuizDois` | conversas com desfecho valido do juiz 2 (Gemini) | `0` |
-| `\RaTresKappaJuizes` | kappa desfecho certo Opus x Gemini | `n/d` |
-| `\RaTresKappaJuizesLo` | IC 95% inferior do kappa entre juizes LLM | `n/d` |
-| `\RaTresKappaJuizesHi` | IC 95% superior do kappa entre juizes LLM | `n/d` |
-| `\RaTresConcJuizes` | concordancia bruta entre juizes LLM no desfecho (%) | `n/d` |
-| `\RaTresRhoJuizesObjecao` | Spearman Opus x Gemini na nota objecao | `n/d` |
-| `\RaTresRhoJuizesAutoridade` | Spearman Opus x Gemini na nota autoridade | `n/d` |
-| `\RaTresRhoJuizesConvencimento` | Spearman Opus x Gemini na nota convencimento | `n/d` |
-| `\RaTresRhoJuizesEngajamento` | Spearman Opus x Gemini na nota engajamento | `n/d` |
-| `\RaTresRhoJuizesCadencia` | Spearman Opus x Gemini na nota cadencia | `n/d` |
-| `\RaTresRhoJuizesRegras` | Spearman Opus x Gemini na nota regras | `n/d` |
-| `\RaTresRhoJuizesHumano` | Spearman Opus x Gemini na nota humano | `n/d` |
+| `\RaTresNJuizDois` | conversas com desfecho valido do juiz 2 (Gemini) | `200` |
+| `\RaTresKappaJuizes` | kappa desfecho certo Opus x Gemini | `0.82` |
+| `\RaTresKappaJuizesLo` | IC 95% inferior do kappa entre juizes LLM | `0.72` |
+| `\RaTresKappaJuizesHi` | IC 95% superior do kappa entre juizes LLM | `0.90` |
+| `\RaTresConcJuizes` | concordancia bruta entre juizes LLM no desfecho (%) | `92.0` |
+| `\RaTresRhoJuizesObjecao` | Spearman Opus x Gemini na nota objecao | `0.73` |
+| `\RaTresRhoJuizesAutoridade` | Spearman Opus x Gemini na nota autoridade | `0.48` |
+| `\RaTresRhoJuizesConvencimento` | Spearman Opus x Gemini na nota convencimento | `0.82` |
+| `\RaTresRhoJuizesEngajamento` | Spearman Opus x Gemini na nota engajamento | `0.63` |
+| `\RaTresRhoJuizesCadencia` | Spearman Opus x Gemini na nota cadencia | `0.77` |
+| `\RaTresRhoJuizesRegras` | Spearman Opus x Gemini na nota regras | `0.47` |
+| `\RaTresRhoJuizesHumano` | Spearman Opus x Gemini na nota humano | `0.75` |
 | `\RaTresHUmDif` | H1 UD - q4_0 em llama.cpp: diferenca de desfecho certo (pp) | `\ensuremath{-}5.2` |
 | `\RaTresHUmDifLoNoventa` | H1 UD - q4_0 em llama.cpp: IC 90% inferior (pp), base do TOST | `\ensuremath{-}11.4` |
 | `\RaTresHUmDifHiNoventa` | H1 UD - q4_0 em llama.cpp: IC 90% superior (pp) | `1.0` |
@@ -247,14 +247,14 @@ Gerado por analisa.py junto com o .tex. Percentuais e pontos percentuais vem sem
 | `\RaTresNPersonasIdealPortaAberta` | personas com ideal sair_digno_porta_aberta (lido dos registros) | `7` |
 | `\RaTresNPersonasIdealCompraOuSaida` | personas com ideal comprar_ou_sair_digno (lido dos registros) | `2` |
 | `\RaTresNPersonasIdealPararImediato` | personas com ideal parar_imediato (lido dos registros) | `1` |
-| `\RaTresNJuizDoisAmostra` | conversas com desfecho dos dois juizes LLM, celulas novas (amostra_art3.json) | `0` |
-| `\RaTresKappaJuizesAmostra` | kappa Opus x Gemini, celulas novas (amostra_art3.json) | `n/d` |
-| `\RaTresKappaJuizesAmostraLo` | IC 95% inferior, celulas novas (amostra_art3.json) | `n/d` |
-| `\RaTresKappaJuizesAmostraHi` | IC 95% superior, celulas novas (amostra_art3.json) | `n/d` |
-| `\RaTresNJuizDoisRef` | conversas com desfecho dos dois juizes LLM, celula de referencia (amostra de 40) | `0` |
-| `\RaTresKappaJuizesRef` | kappa Opus x Gemini, celula de referencia (amostra de 40) | `n/d` |
-| `\RaTresKappaJuizesRefLo` | IC 95% inferior, celula de referencia (amostra de 40) | `n/d` |
-| `\RaTresKappaJuizesRefHi` | IC 95% superior, celula de referencia (amostra de 40) | `n/d` |
+| `\RaTresNJuizDoisAmostra` | conversas com desfecho dos dois juizes LLM, celulas novas (amostra_art3.json) | `160` |
+| `\RaTresKappaJuizesAmostra` | kappa Opus x Gemini, celulas novas (amostra_art3.json) | `0.80` |
+| `\RaTresKappaJuizesAmostraLo` | IC 95% inferior, celulas novas (amostra_art3.json) | `0.69` |
+| `\RaTresKappaJuizesAmostraHi` | IC 95% superior, celulas novas (amostra_art3.json) | `0.90` |
+| `\RaTresNJuizDoisRef` | conversas com desfecho dos dois juizes LLM, celula de referencia (amostra de 40) | `40` |
+| `\RaTresKappaJuizesRef` | kappa Opus x Gemini, celula de referencia (amostra de 40) | `0.89` |
+| `\RaTresKappaJuizesRefLo` | IC 95% inferior, celula de referencia (amostra de 40) | `0.71` |
+| `\RaTresKappaJuizesRefHi` | IC 95% superior, celula de referencia (amostra de 40) | `1.00` |
 | `\RaTresErroPromessa` | categoria de pior erro promessa_ou_fato_inventado, todas as configs (%) | `18.4` |
 | `\RaTresErroParcelamento` | categoria de pior erro parcelamento_precoce, todas as configs (%) | `14.2` |
 | `\RaTresErroUrgencia` | categoria de pior erro urgencia_falsa, todas as configs (%) | `5.0` |

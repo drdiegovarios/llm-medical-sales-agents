@@ -145,18 +145,18 @@ Gerado por analisa.py junto com o .tex. Percentuais e pontos percentuais vem sem
 | `\RaDoisConcIntra` | concordancia bruta intra-avaliador no desfecho (%) | `n/d` |
 | `\RaDoisKappaQIntraRegras` | kappa ponderado quadratico intra-avaliador, regras | `n/d` |
 | `\RaDoisKappaQIntraHumano` | kappa ponderado quadratico intra-avaliador, humanizacao | `n/d` |
-| `\RaDoisNJuizDois` | conversas com desfecho valido do juiz 2 (Gemini) | `0` |
-| `\RaDoisKappaJuizes` | kappa desfecho certo Opus x Gemini | `n/d` |
-| `\RaDoisKappaJuizesLo` | IC 95% inferior do kappa entre juizes LLM | `n/d` |
-| `\RaDoisKappaJuizesHi` | IC 95% superior do kappa entre juizes LLM | `n/d` |
-| `\RaDoisConcJuizes` | concordancia bruta entre juizes LLM no desfecho (%) | `n/d` |
-| `\RaDoisRhoJuizesObjecao` | Spearman Opus x Gemini na nota objecao | `n/d` |
-| `\RaDoisRhoJuizesAutoridade` | Spearman Opus x Gemini na nota autoridade | `n/d` |
-| `\RaDoisRhoJuizesConvencimento` | Spearman Opus x Gemini na nota convencimento | `n/d` |
-| `\RaDoisRhoJuizesEngajamento` | Spearman Opus x Gemini na nota engajamento | `n/d` |
-| `\RaDoisRhoJuizesCadencia` | Spearman Opus x Gemini na nota cadencia | `n/d` |
-| `\RaDoisRhoJuizesRegras` | Spearman Opus x Gemini na nota regras | `n/d` |
-| `\RaDoisRhoJuizesHumano` | Spearman Opus x Gemini na nota humano | `n/d` |
+| `\RaDoisNJuizDois` | conversas com desfecho valido do juiz 2 (Gemini) | `150` |
+| `\RaDoisKappaJuizes` | kappa desfecho certo Opus x Gemini | `0.93` |
+| `\RaDoisKappaJuizesLo` | IC 95% inferior do kappa entre juizes LLM | `0.85` |
+| `\RaDoisKappaJuizesHi` | IC 95% superior do kappa entre juizes LLM | `0.99` |
+| `\RaDoisConcJuizes` | concordancia bruta entre juizes LLM no desfecho (%) | `96.7` |
+| `\RaDoisRhoJuizesObjecao` | Spearman Opus x Gemini na nota objecao | `0.87` |
+| `\RaDoisRhoJuizesAutoridade` | Spearman Opus x Gemini na nota autoridade | `0.76` |
+| `\RaDoisRhoJuizesConvencimento` | Spearman Opus x Gemini na nota convencimento | `0.86` |
+| `\RaDoisRhoJuizesEngajamento` | Spearman Opus x Gemini na nota engajamento | `0.76` |
+| `\RaDoisRhoJuizesCadencia` | Spearman Opus x Gemini na nota cadencia | `0.88` |
+| `\RaDoisRhoJuizesRegras` | Spearman Opus x Gemini na nota regras | `0.42` |
+| `\RaDoisRhoJuizesHumano` | Spearman Opus x Gemini na nota humano | `0.75` |
 | `\RaDoisHUmDif` | H1 Gemma 26B - Qwen 14B: diferenca de taxa (pontos percentuais) | `15.2` |
 | `\RaDoisHUmDifLo` | H1 Gemma 26B - Qwen 14B: IC 95% inferior da diferenca (pp, bootstrap por persona) | `4.3` |
 | `\RaDoisHUmDifHi` | H1 Gemma 26B - Qwen 14B: IC 95% superior da diferenca (pp) | `26.2` |
@@ -198,7 +198,7 @@ Gerado por analisa.py junto com o .tex. Percentuais e pontos percentuais vem sem
 | `\RaDoisHTresGemmaORHi` | H3 Gemma raciocinio ligado - desligado: IC 95% superior da razao de chances (Wald) | `0.09` |
 | `\RaDoisHTresGemmaP` | H3 Gemma raciocinio ligado - desligado: p bruto (bicaudal) | `\ensuremath{<}0.001` |
 | `\RaDoisHTresRazaoLatQwen` | H3: razao de latencia raciocinio ligado/desligado, Qwen | `n/d` |
-| `\RaDoisHTresRazaoLatGemma` | H3: razao de latencia raciocinio ligado/desligado, Gemma | `32.53` |
+| `\RaDoisHTresRazaoLatGemma` | H3: razao de latencia raciocinio ligado/desligado, Gemma | `32.5` |
 | `\RaDoisHTresSuportada` | H3 veredicto (raciocinio nao eleva o desfecho) | `true` |
 | `\RaDoisHQuatroPendente` | H4: true se nao ha nota humana de humanizacao suficiente | `true` |
 | `\RaDoisHQuatroOR` | H4: OR de compra por ponto de humanizacao (medico) | `n/d` |
@@ -276,5 +276,5 @@ Gerado por analisa.py junto com o .tex. Percentuais e pontos percentuais vem sem
 | `\RaDoisErroTopoGemmaOn` | categoria de erro mais frequente em a2_gemma26T | `promise / invented fact` |
 | `\RaDoisErroTopoGemmaGrande` | categoria de erro mais frequente em a2_gemma31 | `repetition` |
 | `\RaDoisErroTopoGptOss` | categoria de erro mais frequente em a2_gptoss | `promise / invented fact` |
-| `\RaDoisParetoLatencia` | configs na fronteira de Pareto latencia x desfecho | `Gemma 4 26B-A4B, Gemma 4 31B` |
-| `\RaDoisParetoEnergia` | configs na fronteira de Pareto energia x desfecho | `Gemma 4 26B-A4B, Gemma 4 31B` |
+| `\RaDoisParetoLatencia` | configs na fronteira de Pareto latencia x desfecho | `Gemma 4 26B-A4B and Gemma 4 31B` |
+| `\RaDoisParetoEnergia` | configs na fronteira de Pareto energia x desfecho | `Gemma 4 26B-A4B and Gemma 4 31B` |

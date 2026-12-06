@@ -1010,7 +1010,7 @@ def artigo2(ctx):
     macros_contraste(M, "HTresQwen", rq, "H3 Qwen raciocinio ligado - desligado")
     macros_contraste(M, "HTresGemma", rg, "H3 Gemma raciocinio ligado - desligado")
     M.add("HTresRazaoLatQwen", num(H[3]["razao_lat_qwen"], 2), "H3: razao de latencia raciocinio ligado/desligado, Qwen")
-    M.add("HTresRazaoLatGemma", num(H[3]["razao_lat_gemma"], 2), "H3: razao de latencia raciocinio ligado/desligado, Gemma")
+    M.add("HTresRazaoLatGemma", num(H[3]["razao_lat_gemma"], 1), "H3: razao de latencia raciocinio ligado/desligado, Gemma")
     M.add("HTresSuportada", vb(v[3]), "H3 veredicto (raciocinio nao eleva o desfecho)")
     M.add("HQuatroPendente", vb(H[4]["pendente"]), "H4: true se nao ha nota humana de humanizacao suficiente")
     if True:
@@ -1078,8 +1078,11 @@ def artigo2(ctx):
     fl = E.pareto({c: (p["lat"], p["taxa"]) for c, p in pts.items()})
     fe = E.pareto({c: (p["wh"], p["taxa"]) for c, p in pts.items()})
     ctx.res["pareto"] = dict(latencia=fl, energia=fe)
-    M.add("ParetoLatencia", tex_esc(", ".join(ctx.rot[c].replace("\\_", "_") for c in fl)), "configs na fronteira de Pareto latencia x desfecho")
-    M.add("ParetoEnergia", tex_esc(", ".join(ctx.rot[c].replace("\\_", "_") for c in fe)), "configs na fronteira de Pareto energia x desfecho")
+    def juntar(cs):
+        n = [ctx.rot[c].replace("\\_", "_") for c in cs]
+        return n[0] if len(n) == 1 else ", ".join(n[:-1]) + tr(" and ", " e ") + n[-1]
+    M.add("ParetoLatencia", tex_esc(juntar(fl)), "configs na fronteira de Pareto latencia x desfecho")
+    M.add("ParetoEnergia", tex_esc(juntar(fe)), "configs na fronteira de Pareto energia x desfecho")
     ctx.res["sensibilidade"] = dict(gee=dict(params=list(gee.params), ep=list(gee.bse)),
                                     bayes=dict(fe_mean=list(bay.fe_mean), fe_sd=list(bay.fe_sd)))
 
