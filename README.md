@@ -19,7 +19,7 @@ All prospective patients are synthetic personas played by an LLM simulator. No r
 - `data/human/`: the physician's blinded ratings (`avaliacao_humana_1.csv`, analysis input) and the same ratings with his free comments in Portuguese and the failure codes assigned by a coder blind to configuration (`physician_ratings_comments.csv`). Ratings were locked on 6 December 2026, 15:00 UTC.
 - `results/`: tables, figures and macros produced by the analysis code.
 
-Agent messages in the transcripts may contain URLs, registry numbers or payment keys invented by the models; inventing such facts is one of the failure modes the study measures.
+Agent messages in the transcripts may contain URLs, registry numbers or payment keys invented by the models; inventing such facts is one of the failure modes the study measures. In the released transcripts and judge batches, phone numbers, Lattes CV ids and the paths of Instagram and YouTube links are masked with X characters of the same length (for example `lattes.cnpq.br/XXXXXXXXXXXXXXXX`), so text-length estimates and the keyword coding of errors are unchanged.
 
 ## Study 2 (`art2/`)
 
