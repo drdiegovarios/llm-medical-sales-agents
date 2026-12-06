@@ -1,0 +1,18 @@
+%% Gerado por analisa.py
+\begin{table}[htbp]
+\centering
+\small
+\caption{Latency, GPU energy (integrated 1 Hz power samples, 3 parallel repetitions, divided by conversations) and energy cost per correct outcome.}
+\label{tab:efic2}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrrrrr}
+\toprule
+Model & Correct \% & Median s/turn & p90 s/turn & Wh/conv. & Wh/correct & Peak VRAM GiB & Max $^\circ$C & R\$ per 1000 correct \\
+\midrule
+Qwen3 14B & 48.1 & 2.3 & 2.9 & 0.48 & 0.99 & 10.1 & 74 & 1.53 \\
+Gemma 4 26B-A4B & 63.3 & 1.5 & 1.9 & 0.29 & 0.46 & 14.5 & 73 & 0.71 \\
+Gemma 4 26B-A4B + reasoning & 13.8 & 48.8 & 54.1 & 0.74 & 5.34 & 14.5 & 76 & 8.29 \\
+Gemma 4 31B & 70.0 & 24.2 & 27.3 & 1.29 & 1.84 & 15.2 & 77 & 2.85 \\
+gpt-oss-20b & 32.9 & 1.8 & 2.2 & 0.35 & 1.06 & 11.3 & 79 & 1.64 \\
+\bottomrule
+\end{tabular}}
+\end{table}

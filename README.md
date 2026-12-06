@@ -5,7 +5,7 @@ Materials for three preregistered studies on LLM agents that answer prospective 
 | Study | Registration | Folder |
 |---|---|---|
 | 1. Cloud vs local models, direct vs orchestrated | https://osf.io/3epnj | `art1/` |
-| 2. Open-weights models on one 16 GB GPU | https://osf.io/6x73j | `art2/` (to be added) |
+| 2. Open-weights models on one 16 GB GPU | https://osf.io/6x73j | `art2/` |
 | 3. Quantization format and inference runtime | https://osf.io/e7kbd | `art3/` |
 
 All prospective patients are synthetic personas played by an LLM simulator. No real patient conversation or personal data is included.
@@ -20,6 +20,16 @@ All prospective patients are synthetic personas played by an LLM simulator. No r
 - `results/`: tables, figures and macros produced by the analysis code.
 
 Agent messages in the transcripts may contain URLs, registry numbers or payment keys invented by the models; inventing such facts is one of the failure modes the study measures.
+
+## Study 2 (`art2/`)
+
+- `harness/`: files of the frozen release used for the analysed runs (git tag `artigo2-freeze-v1.1`, commit `7609771`); it differs from `artigo2-freeze-v1` (commit `68b6f39`, used for the Qwen3 14B run) only in the handling of client errors described in the article.
+- `run/`: run scripts (`roda_art23.sh` for the first run on 5 December 2026, `roda_a2_refaz.sh` and `roda_a2_v2.sh` to `roda_a2_v8.sh` for the re-runs, `guarda_a2r.sh` usage-limit guard, `liga_ventoinha.sh` fan curve), the provenance file (versions, model hashes, server settings, dated re-run log) and `logs/`: per-repetition run logs, the local runner log and the llama.cpp server log of the Gemma 4 26B-A4B run. The server log of the reasoning-on run was overwritten by the next run and is not available. Persona orders are those of `art1/run/`.
+- `data/transcripts/`: the 1,050 analysed conversations (`dif_a2_<config>_r<rep>.jsonl`: `qwen14`, `gemma26`, `gemma26T` with reasoning, `gemma31`, `gptoss`) with the primary judge's scores. Quarantined runs are not released.
+- `data/energy/`: per-second GPU power, memory and temperature per configuration, including the aborted Qwen3 14B reasoning-on runs (`qwen14T`, excluded from the analysis).
+- `data/second_judge/`: the sample file (`amostra_art2.json`), the 30 batches and the batch map. The second judge's responses will be added when they are complete.
+- `results/en/` and `results/pt/`: tables, figures and macros produced by `analisa.py --artigo 2 --tarifa 1.5521`, `nuvem_art2.py` and `cenarios_art2.py`, in that order.
+- `analysis/`: `analisa.py` (the same file as `art3/analysis/analisa.py`), `nuvem_art2.py` (token and API cost estimate of the cloud agents of Study 1, from transcript text length) and `cenarios_art2.py` (tariff, card and local versus cloud cost scenarios); run them with the other modules of the top-level `analysis/` folder.
 
 ## Study 3 (`art3/`)
 

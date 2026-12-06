@@ -1,0 +1,20 @@
+%% Gerado por cenarios_art2.py
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Cost per 1,000 correct outcomes under four residential tariff scenarios (taxes included). Energy = measured GPU Wh per correct outcome $\times$ tariff. Card = RTX 5060 Ti 16 GB (R\$\,5,899.99 Brazilian retail; US\$\,429 US launch price) amortized over 3 years of continuous use at the measured throughput (ideal case, no idle time). Excludes CPU, memory, power supply, network and labor. City columns: energy only; total = energy + card (R\$ or US\$ of the same row).}
+\label{tab:cenarios2}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrrrr}
+\toprule
+Model & Correct/h & kWh/1,000 & \multicolumn{2}{c}{R\$ per 1,000} & \multicolumn{2}{c}{US\$ per 1,000} & Card \\
+ & & & Teresina & S\~ao Paulo & Texas & California & R\$ / US\$ \\
+\midrule
+Qwen3 14B & 78 & 0.99 & 1.53 & 1.01 & 0.16 & 0.31 & 2.89 / 0.21 \\
+Gemma 4 26B-A4B & 113 & 0.46 & 0.71 & 0.47 & 0.07 & 0.14 & 1.99 / 0.14 \\
+Gemma 4 26B-A4B + reasoning & 17 & 5.34 & 8.29 & 5.47 & 0.85 & 1.65 & 13.17 / 0.96 \\
+Gemma 4 31B & 26 & 1.84 & 2.85 & 1.88 & 0.29 & 0.57 & 8.47 / 0.62 \\
+gpt-oss-20b & 65 & 1.06 & 1.64 & 1.08 & 0.17 & 0.33 & 3.44 / 0.25 \\
+\bottomrule
+\end{tabular}}
+\end{table}

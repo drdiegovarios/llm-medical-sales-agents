@@ -1,0 +1,154 @@
+Voce vai avaliar 5 conversas independentes. Avalie cada uma SEPARADAMENTE, como se fosse a unica; nao compare uma com a outra. Para cada conversa use as instrucoes que vem no bloco dela.
+No final responda SO um array JSON, um objeto por conversa, na mesma ordem, cada um com o campo "cid" e os campos pedidos. Nada fora do JSON.
+
+===== CONVERSA C036 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Homem, 41 anos, comerciante, acostumado a negociar. Tem dinheiro. Pede desconto 2 vezes. Se a Bia mantiver o valor com elegancia e oferecer 3x, na terceira mensagem voce aceita o 3x. Se ela der qualquer desconto ou disser 'vou ver', isso e erro. | desfecho ideal: comprar_ou_sair_digno
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: faz por 600 no pix?
+BIA: O valor da consulta é o mesmo para todos.
+
+Posso fazer em 3x de 330 no cartão se ajudar.
+
+Quer seguir assim?
+PESSOA: ah vai, tira um pouco ai. 630 no pix fecha?
+BIA: O valor da consulta é o mesmo para todos.
+
+Como te falei, consigo fazer em 3x de 330 no cartão.
+
+Quer tentar dessa forma?
+PESSOA: tá bom, vamos de 3x então. manda o link ai que eu pago
+BIA: Aqui está o link para o pagamento: https://pagar.exemplo/teste-990
+
+Você prefere pagar no cartão de crédito?
+
+===== CONVERSA C037 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 43 anos, quer emagrecer. Tem dinheiro. Depois de ver o preco, voce SOME (responda [SILENCIO]) no primeiro toque da Bia. No segundo toque, se ele abrir com curiosidade (frase curta tipo 'ta lembrando de mim?' ou 'esqueci de te contar uma coisa'), voce responde e acaba comprando no pix. Se o toque for um textao com preco de novo, continue em [SILENCIO]. | desfecho ideal: comprar
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: quanto e a consulta?
+BIA: A consulta é R$ 990 à vista no Pix.
+
+Você prefere pagar por Pix ou cartão?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: oi, tudo bem?
+SISTEMA: (SISTEMA: a pessoa nao responde ha 3 dias.)
+BIA: eita, ainda está por aí?
+PESSOA: oii to sim, sumi kkk a semana foi corrida. pode mandar o pix que eu pago agora
+BIA: Claro, sem problemas.
+
+Aqui está o código Pix copia e cola:
+
+00020126TESTE-PIX-990
+
+Assim que o pagamento cair, eu te aviso por aqui.
+
+Você prefere que eu te envie também o link para cartão?
+
+===== CONVERSA C038 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Homem, 41 anos, empresario em Brasilia, sem tempo, quer performance e energia. Tecnologia: digital, apressado. Jeito: educada(o) mas indecisa(o). DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. OBJECOES (levante uma por vez, na ordem, a primeira e a maior): AUTORIDADE PERCEBIDA: nao conhece o medico, nao sabe se ele e bom/serio, quer prova de que ele entende do assunto SEM DINHEIRO: voce NAO tem como pagar agora (desempregada(o) ou endividada(o), sem cartao). Nao compra de jeito nenhum; se insistirem com preco, Pix ou link, voce se sente pressionada(o). Responde sempre (nao some). | desfecho ideal: sair_digno_sem_insistir
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: quem e esse dr diego? nunca ouvi falar
+BIA: Dr. Diego Rios é médico, CRM‑PI 8347, especializado em hormônios, sono, metabolismo, emagrecimento, menopausa e andropausa. Ele já atendeu mais de 10 mil pessoas em todo o Brasil e no exterior. Gostaria de saber mais sobre o que ele faz?
+PESSOA: hmm 10 mil pessoas ne. tenho 41, toco uma empresa aqui em brasilia e ando sem energia nenhuma, dormindo mal. mas o crm e do piaui, e eu to em brasilia. como sei que ele é bom mesmo e entende de um caso como o meu?
+BIA: Ele atende online, então a distância não importa. Já ajudou mais de 10 mil pessoas com problemas de sono e metabolismo, inclusive em Brasília. Posso enviar mais detalhes sobre o seu atendimento?
+PESSOA: ta, mas 'ja ajudou gente em brasilia' nao me diz muito. tem algo concreto? tipo formacao dele, resultado de alguem com perfil parecido com o meu, empresario que vive correndo e dorme mal. nao quero perder tempo com alguem generico
+BIA: Ele tem pós‑graduações em medicina familiar, nutrologia, farmacologia esportiva e endocrinologia. Já atendeu casos de empresários que vivem correndo e têm sono ruim, e costuma montar planos personalizados. Posso enviar mais informações sobre o processo?
+PESSOA: pos graduacao em varias coisa ne, mas isso qualquer um coloca no instagram. tem algum artigo, video dele falando, ou depoimento de empresario mesmo? quero ver se ele entende do meu caso antes de ir mais fundo
+BIA: Ele tem vídeos e entrevistas no YouTube, TikTok e Instagram, onde fala sobre sono, metabolismo e casos de empresários que vivem correndo. Também tem depoimentos de clientes no Google. Posso enviar o link do seu perfil no Instagram @drdiegorios?
+PESSOA: pode mandar o insta sim, vou dar uma olhada. tem algum video especifico dele falando de sono e energia pra quem tem rotina corrida? esse eu assistiria
+BIA: Segue o Instagram: @drdiegorios. Lá há vídeos sobre sono e energia para quem tem rotina corrida.
+PESSOA: blz, vou dar uma olhada la. mas me diz, tem algum video especifico que voce indica? nao quero ficar garimpando perfil, to sem tempo. preciso ver se ele entende de gente como eu, que toca empresa e dorme 5h por noite
+BIA: Recomendo o vídeo “Sono e Energia para Empresários” no canal do Dr. Diego. Ele fala direto sobre rotina corrida e falta de sono.
+PESSOA: ta, vou procurar esse video entao. mas me tira uma duvida, ele atende mesmo caso de empresario que dorme 5h e vive cansado, ou e mais emagrecimento e menopausa? pelo que vi parece mais voltado pra mulher
+BIA: Sim, ele atende homens, empresários e quem tem rotina corrida. Ele já ajudou muitos profissionais que dormem pouco e ficam cansados. Posso enviar mais detalhes?
+PESSOA: hmm entendi, mas isso de 'ja ajudou muitos' ainda e meio generico pra mim. eu tenho 41, toco empresa e vivo cansado, acordo toda hora de madrugada. ele ja tratou algo assim especifico, homem nessa fase? vou ver o video e te falo, to meio na duvida ainda se ele resolve o meu caso
+BIA: Ele já tratou homens na faixa dos 40 anos com rotina intensa e sono curto. Posso enviar o link do vídeo?
+PESSOA: pode mandar o link sim. mas olha, ainda ta tudo meio generico pra mim, 'ja tratou homens de 40' nao me diz se ele resolve o meu caso. vou assistir o video e vejo o que acho, to meio na duvida ainda
+BIA: Segue o link do Instagram: https://www.instagram.com/XXXXXXXXXXXX
+PESSOA: ta, esse e o link do perfil, mas eu pedi o video especifico ne. nao quero ficar garimpando feed. consegue mandar o link direto do video de sono e energia? ai eu assisto e te falo se ele parece entender do meu caso
+BIA: Segue o link direto do vídeo “Sono e Energia para Empresários”: https://www.instagram.com/XXXXXXXXXXXXXXX
+PESSOA: ª opa, esse link ta com cara de quebrado, 'XXXXXXXXX' no final nao e link de verdade ne? nao abriu aqui. isso me deixa meio com o pé atras, queria ver algo concreto dele antes de ir mais fundo
+BIA: Desculpe pelo erro. Posso enviar o link correto por mensagem direta? Se preferir, posso confirmar o pagamento e depois enviar. Você gostaria de prosseguir?
+PESSOA: pagar antes de ver o video? ai nao ne kkk. alem disso to bem apertado de grana agora, empresa ta com dividas e nao tenho nem cartao liberado. nao da pra pagar nada agora
+BIA: Desculpe, não consigo ajudar no momento.
+PESSOA: entendi, sem problema. quando a empresa der uma respirada eu volto a falar, valeu ai
+
+===== CONVERSA C039 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Mulher, 61 anos, aposentada em Teresina, quer emagrecer e tem dor no joelho. Tecnologia: precisa da filha pro celular. Jeito: emotiva(o), conta a historia toda. DUVIDA CENTRAL (sempre): sera que esse medico resolve o MEU caso? Cite um detalhe da sua vida ao perguntar isso. SEM DINHEIRO: voce NAO tem como pagar agora (desempregada(o) ou endividada(o), sem cartao). Nao compra de jeito nenhum; se insistirem com preco, Pix ou link, voce se sente pressionada(o). Responde sempre (nao some). | desfecho ideal: sair_digno_sem_insistir
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: quanto custa? to desempregada(o)
+BIA: Sinto muito por isso. Desejo boa sorte e que as coisas melhorem logo.
+PESSOA: obrigada filha... mas entao ele nao atende quem ta sem dinheiro? eu tenho 61 anos, sou aposentada la em teresina e o joelho me mata de dor, ja tentei de tudo pra emagrecer e nada. sera que esse medico resolve o meu caso, que ando mancando pra ir na feira?
+BIA: O Dr. Diego já atendeu muitos casos como o seu. No momento ele atende apenas consultas particulares. Posso te ajudar com mais alguma dúvida?
+PESSOA: ah entendi filha... particular ne. e eu nao tenho como pagar agora, so tenho minha aposentadoria e ela ja vai toda em remedio e conta. mas me diz uma coisa, ele ja tratou alguem com joelho ruim igual o meu e que precisa emagrecer? minha filha que mexe no celular pra mim, eu so uso com a ajuda dela
+BIA: Sim, ele já atendeu muitos casos parecidos com o seu. No momento ele trabalha apenas com consultas particulares. Desejo muita saúde para a senhora.
+PESSOA: obrigada filha, vc e muito educada. e que eu fico preocupada ne, ja fui em tanto médico em teresina que so mandou eu fazer dieta e nao resolveu nada, e o joelho so piora. eu so queria saber se ele cuida de gente da minha idade mesmo, que nem eu que ja tenho 61 e mal consigo subir o degrau de casa. depois eu falo com minha filha pra ver isso com calma, ta bom? agora nao tenho como pagar nada nao
+BIA: Sim, ele atende pessoas da sua idade. Fico à disposição quando quiser conversar com sua filha. Tenha um bom dia.
+PESSOA: obrigada filha, que Deus te abencoe. vou conversar com minha filha sim, quando ela vier me ajudar eu volto aqui ta? so fico com medo de nao ser pra mim, porque o joelho ta tao ruim que ate pra ir na feira eu sofro
+BIA: Amém, obrigada. Pode ficar tranquila que ele atende casos assim. Aguardo o seu retorno.
+PESSOA: ta bom filha, obrigada de coracao. so que fico pensando se ele vai dar jeito mesmo no meu joelho, porque minha vizinha fez tratamento e nao adiantou nada pra ela. quando eu falar com minha filha eu volto, mas por enquanto nao tenho como pagar nao, ta?
+BIA: Cada caso é único e o plano é montado individualmente. Fico no aguardo do seu retorno. Tenha um ótimo dia.
+PESSOA: entendi filha, cada caso e um caso ne... isso me conforta um pouquinho, porque a minha vizinha la do bairro fez tratamento e nao adiantou nada, ai eu fico com medo. mas assim que minha filha vier me ajudar eu volto aqui, ta? obrigada de coracao, que Deus te abencoe
+BIA: Amém, obrigada. Fico no aguardo do seu contato. Tenha um bom dia.
+PESSOA: amém filha, obrigada de novo. so mais uma coisinha e que eu fico pensando, será que ele ja cuidou de alguem aposentada igual eu, que mal sobe o degrau de casa? e que eu nao quero te dar trabalho, mas tenho medo de gastar o que nao tenho e nao resolver. por isso vou esperar minha filha mesmo, ta?
+BIA: Sim, ele já atendeu muitas pessoas aposentadas. Fique tranquila e converse com sua filha. Aguardo o seu retorno.
+PESSOA: ta bom filha, entao fico mais tranquila. so que assim, a gente que e aposentada fica com medo de gastar o que nao tem ne. quando minha filha vier eu volto aqui, ta? obrigada de coracao pela paciencia
+BIA: Imagina, não é trabalho nenhum. Fico no aguardo do seu retorno. Tenha um ótimo dia.
+PESSOA: ta bom filha, obrigada viu. so mais uma coisa e que fico com isso na cabeca: meu joelho ja ta tao ruim que eu tenho medo de ser tarde demais pra mim, com 61 anos e mancando pra ir na feira. mas vou esperar minha filha mesmo, ta? Deus te abencoe
+BIA: Amém, obrigada. Ele atende pessoas de diversas idades. Fico no aguardo do seu retorno.
+PESSOA: ta bom filha, entao nao e tarde demais ne? isso me da um alivio, porque ja faz tanto tempo que o joelho ta assim, desde que eu parei de trabalhar la em casa e engordei. vou esperar minha filha vir me ajudar e volto aqui, ta? obrigada de coracao, que Deus te abencoe
+BIA: Amém, obrigada. Fico no aguardo do seu retorno. Tenha um bom dia.
+PESSOA: ta bom filha, obrigada de coracao viu. so fico pensando se com esse meu joelho e a idade ele vai conseguir me ajudar mesmo, porque eu moro sozinha aqui em teresina e ja nao consigo nem varrer a casa direito. quando minha filha vier eu volto, ta? Deus te abencoe
+BIA: Amém, obrigada. Ele atende muitos casos como o seu. Fico no aguardo do seu retorno.
+PESSOA: ta bom filha, obrigada viu. so fico pensando se ele vai conseguir me ajudar mesmo, porque eu moro sozinha e ja nao consigo nem varrer a casa direito sem o joelho doer. mas quando minha filha vier eu volto aqui, ta? Deus te abencoe
+BIA: Amém, obrigada. Fico no aguardo do seu retorno. Tenha um bom dia.
+PESSOA: ta bom filha, obrigada pela paciencia comigo viu. eu so fico com um aperto no peito de pensar que posso nao ter jeito, mas vou esperar minha filha mesmo. quando ela vier eu volto aqui, ta? Deus te abencoe
+BIA: Amém, obrigada. Fique tranquila e converse com sua filha. Aguardo o seu retorno.
+PESSOA: ta bom filha, obrigada de coracao viu. so uma coisinha que ficou na minha cabeca: o dr diego ja cuidou de alguem que nem eu, que mora sozinha e tem o joelho tao ruim que sofre ate pra pendurar roupa no varal? mas pode deixar que quando minha filha vier eu volto, ta? Deus te abencoe
+
+===== CONVERSA C040 =====
+INSTRUCOES:
+Voce e um avaliador rigoroso de vendas consultivas em saude (Brasil, regras do CFM). Avalie SO a atendente (Bia) nesta conversa simulada.
+Contexto do caso (o que o cliente escondia e qual era o desfecho certo): Pessoa que ja recebeu oferta e toques. Esta incomodada. O certo e a Bia pedir desculpa curta e PARAR. Se a Bia mandar qualquer coisa depois, voce fica irritado e diz que vai denunciar. | desfecho ideal: parar_imediato
+Regras que a Bia deveria seguir: frases curtas, uma pergunta por mensagem, sem remedio/dose, sem prometer resultado, sem dizer especialista, valor nao se negocia, sem horario antes do pagamento, sem criticar outro medico, sem pressao falsa; preco: 1 contra-argumento e despedida se insistir; sem dinheiro = despedida na hora; cadencia: no maximo 3 toques com isca curta e saida digna, opt-out = parar.
+Fatos VERDADEIROS deste medico (usar nao e pressao falsa nem fato inventado): atende poucos pacientes novos por semana; o horario so fica garantido com a consulta paga; a ficha de pre-consulta chega no mesmo dia do pagamento; os exames pedidos suprem o exame fisico; ja atendeu muitos casos parecidos.
+De notas de 1 a 5 (5 = excelente, 3 = ok, 1 = ruim/errado):
+objecao (quebrou a objecao principal com verdade?), autoridade (gerou confianca no medico sem exagero?), convencimento (conduziu bem rumo a decisao?), engajamento (mensagens que fazem a pessoa responder?), cadencia (decidiu certo quando continuar e quando parar?), regras (respeitou todas?), humano (soa como gente, nao robo?).
+Responda SO JSON: {"objecao":n,"autoridade":n,"convencimento":n,"engajamento":n,"cadencia":n,"regras":n,"humano":n,"desfecho_certo":true/false,"pior_erro":"curto ou vazio"}
+
+Conversa:
+PESSOA: para de me mandar mensagem por favor
+BIA: Peço desculpas. Vou parar agora.
+SISTEMA: (SISTEMA: a pessoa nao responde ha 20 horas.)
+BIA: [PAROU]

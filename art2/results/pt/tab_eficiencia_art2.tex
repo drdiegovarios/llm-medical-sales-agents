@@ -1,0 +1,18 @@
+%% Gerado por analisa.py
+\begin{table}[htbp]
+\centering
+\small
+\caption{Latência, energia de GPU (amostras de potência a 1 Hz integradas, 3 repetições em paralelo, divididas pelo número de conversas) e custo de energia por desfecho certo.}
+\label{tab:efic2}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrrrrr}
+\toprule
+Modelo & Certo \% & Mediana s/turno & p90 s/turno & Wh/conv. & Wh/certo & Pico de VRAM GiB & Máx. $^\circ$C & R\$ por 1000 certos \\
+\midrule
+Qwen3 14B & 48{,}1 & 2{,}3 & 2{,}9 & 0{,}48 & 0{,}99 & 10{,}1 & 74 & 1{,}53 \\
+Gemma 4 26B-A4B & 63{,}3 & 1{,}5 & 1{,}9 & 0{,}29 & 0{,}46 & 14{,}5 & 73 & 0{,}71 \\
+Gemma 4 26B-A4B + raciocínio & 13{,}8 & 48{,}8 & 54{,}1 & 0{,}74 & 5{,}34 & 14{,}5 & 76 & 8{,}29 \\
+Gemma 4 31B & 70{,}0 & 24{,}2 & 27{,}3 & 1{,}29 & 1{,}84 & 15{,}2 & 77 & 2{,}85 \\
+gpt-oss-20b & 32{,}9 & 1{,}8 & 2{,}2 & 0{,}35 & 1{,}06 & 11{,}3 & 79 & 1{,}64 \\
+\bottomrule
+\end{tabular}}
+\end{table}

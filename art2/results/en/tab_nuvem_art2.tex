@@ -1,0 +1,25 @@
+%% Gerado por cenarios_art2.py
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Agent cost per 1,000 conversations and per 1,000 correct outcomes, local versus cloud, in the four scenarios. Local: measured GPU energy $\times$ tariff with taxes + card amortized over 3 years of continuous use (R\$\,5,899.99 in Brazil; US\$\,429 launch price in the US). Cloud: tokens estimated from the text length of the Article~1 conversations $\times$ API list price, no caching; in Brazil converted at the PTAX rate of 4 Dec 2026 (R\$\,5.6934) plus 3.5\% IOF. Correct-outcome rates: this study (local) and Article~1 (cloud). Agent only: simulator and judge excluded.}
+\label{tab:nuvem2}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{\begin{tabular}{lrrrrrrrrr}
+\toprule
+Configuration & Correct \% & \multicolumn{2}{c}{Teresina (R\$)} & \multicolumn{2}{c}{S\~ao Paulo (R\$)} & \multicolumn{2}{c}{Texas (US\$)} & \multicolumn{2}{c}{California (US\$)} \\
+ & & conv. & correct & conv. & correct & conv. & correct & conv. & correct \\
+\midrule
+Qwen3 14B (local) & 48.1 & 2.13 & 4.43 & 1.88 & 3.90 & 0.18 & 0.37 & 0.25 & 0.52 \\
+Gemma 4 26B-A4B (local) & 63.3 & 1.71 & 2.71 & 1.56 & 2.46 & 0.14 & 0.22 & 0.18 & 0.29 \\
+Gemma 4 26B-A4B + reasoning (local) & 13.8 & 2.96 & 21.46 & 2.57 & 18.64 & 0.25 & 1.81 & 0.36 & 2.61 \\
+Gemma 4 31B (local) & 70.0 & 7.93 & 11.32 & 7.25 & 10.35 & 0.64 & 0.91 & 0.83 & 1.18 \\
+gpt-oss-20b (local) & 32.9 & 1.67 & 5.08 & 1.49 & 4.52 & 0.14 & 0.42 & 0.19 & 0.58 \\
+\midrule
+Claude Haiku 5.5, direct (cloud) & 72.4 & 12.54 & 17.32 & 12.54 & 17.32 & 2.13 & 2.94 & 2.13 & 2.94 \\
+Claude Haiku 5.5, orchestrated (cloud) & 78.1 & 16.72 & 21.41 & 16.72 & 21.41 & 2.84 & 3.63 & 2.84 & 3.63 \\
+Claude Sonnet 5.5, direct (cloud) & 81.0 & 239.20 & 295.49 & 239.20 & 295.49 & 40.59 & 50.14 & 40.59 & 50.14 \\
+Claude Sonnet 5.5, orchestrated (cloud) & 84.3 & 320.88 & 380.71 & 320.88 & 380.71 & 54.45 & 64.61 & 54.45 & 64.61 \\
+\bottomrule
+\end{tabular}}
+\end{table}

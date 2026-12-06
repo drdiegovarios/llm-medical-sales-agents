@@ -1,0 +1,50 @@
+data_utc=2026-12-05T06:30:07Z
+commit=68b6f392dcba441e286d21a73d408e2629882381
+llama_cpp=b12977
+power_limit=150.00 W
+qwen3-14b-q4_K_M.gguf sha256=a8cc1361f3145dc01f6d77c6c82c9116b9ffe3c97b34716fe20418455876c40e
+gemma-4-26B-A4B-it-qat-q4_0.gguf sha256=3eca3b8f6d7baf218a7dd6bba5fb59a56ee25fe2d567b6f5f589b4f697eca51d
+gemma-4-31B-it-qat-UD-Q4_K_XL.gguf sha256=00b5a7c497f0c8934033088c10a7fa9a4c015e46ee6d89e9c6890650ba5d0e71
+gpt-oss-20b-Q8_0.gguf sha256=bcd455d4034ec02f71a875b46cb17df44a97911d7258291973be4d21f98329f3
+qwen3-14b-q4_K_M.gguf cfg=[-ngl 99 -np 3 -c 18432] 
+gemma-4-26B-A4B-it-qat-q4_0.gguf cfg=[-ngl 99 --n-cpu-moe 4 -np 3 -c 18432] 
+gemma-4-31B-it-qat-UD-Q4_K_XL.gguf cfg=[-ngl 50 -np 2 -c 12288] 
+gpt-oss-20b-Q8_0.gguf cfg=[-ngl 99 -np 3 -c 18432] 
+refazer 2026-12-05T16:06:37Z commit=760977172ad9580e85b76a2835f48b8fbfe9676d motivo=limite de uso do Claude CLI 10:32-13:03 UTC; arquivos originais em /home/diego/teste_venda/quarentena_a2_limite_cli_0512
+gemma-4-26B-A4B-it-qat-q4_0.gguf cfg=[-ngl 99 --n-cpu-moe 4 -np 3 -c 18432] 
+v2 2026-12-05T17:04:34Z commit=760977172ad9580e85b76a2835f48b8fbfe9676d: qwen14T/gemma26T refeitos com TV_THINK=1 (antes rodaram com raciocinio desligado, arquivos em /home/diego/teste_venda/quarentena_a2_raciocinio_desligado_0512); TV_MAXTOK_EXTRA=2100 em qwen14T, gemma26T, gptoss
+gemma-4-31B-it-qat-UD-Q4_K_XL.gguf cfg=[-ngl 50 -np 2 -c 12288] 
+gpt-oss-20b-Q8_0.gguf cfg=[-ngl 99 -np 3 -c 18432] 
+qwen3-14b-q4_K_M.gguf cfg=[-ngl 99 -np 3 -c 18432] 
+gemma-4-26B-A4B-it-qat-q4_0.gguf cfg=[-ngl 99 --n-cpu-moe 4 -np 3 -c 18432] 
+v3 2026-12-05T23:48:02Z: qwen14T abortado por temperatura (83 C) em 05/12 23:43Z sem conversa concluida; refeito com -np 2 e vigia a cada 5 s (pausa 76, retoma 68, aborta 83). gemma26T igual ao v2.
+v2 2026-12-05T23:48:02Z commit=760977172ad9580e85b76a2835f48b8fbfe9676d: qwen14T/gemma26T refeitos com TV_THINK=1 (antes rodaram com raciocinio desligado, arquivos em /home/diego/teste_venda/quarentena_a2_raciocinio_desligado_0512); TV_MAXTOK_EXTRA=2100 em qwen14T, gemma26T, gptoss
+qwen3-14b-q4_K_M.gguf cfg=[-ngl 99 -np 2 -c 12288] 
+gemma-4-26B-A4B-it-qat-q4_0.gguf cfg=[-ngl 99 --n-cpu-moe 4 -np 3 -c 18432] 
+v4 2026-12-05T23:56:04Z: qwen14T abortado de novo por temperatura com -np 2 (23:53Z, 1 conversa); pausa agora congela tambem o llama-server. Roda so gemma26T; qwen14T aguarda decisao.
+v3 2026-12-05T23:56:04Z: qwen14T abortado por temperatura (83 C) em 05/12 23:43Z sem conversa concluida; refeito com -np 2 e vigia a cada 5 s (pausa 76, retoma 68, aborta 83). gemma26T igual ao v2.
+v2 2026-12-05T23:56:04Z commit=760977172ad9580e85b76a2835f48b8fbfe9676d: qwen14T/gemma26T refeitos com TV_THINK=1 (antes rodaram com raciocinio desligado, arquivos em /home/diego/teste_venda/quarentena_a2_raciocinio_desligado_0512); TV_MAXTOK_EXTRA=2100 em qwen14T, gemma26T, gptoss
+gemma-4-26B-A4B-it-qat-q4_0.gguf cfg=[-ngl 99 --n-cpu-moe 4 -np 3 -c 18432] 
+v6 2026-12-06T00:14:44Z: Gemma 26B (q4_0) rodava com --n-cpu-moe 4 sem necessidade (prod roda 100% na placa); como o artigo 2 mede latencia, gemma26 e gemma26T refeitos 100% na GPU, decisao Dr. Diego 05/12. Rodadas com offload em quarentena_a2_gemma26_offload_0512 (sensibilidade). Ordem: qwen14T (-np 2, ar-condicionado ligado), gemma26T, gemma26.
+v5 2026-12-06T00:14:44Z: ultima tentativa qwen14T com -np 2 -c 12288 (ar-condicionado ligado), pedido Dr. Diego 05/12; se abortar por calor, qwen14T sai do artigo 2 como limitacao declarada.
+v4 2026-12-06T00:14:44Z: qwen14T abortado de novo por temperatura com -np 2 (23:53Z, 1 conversa); pausa agora congela tambem o llama-server. Roda so gemma26T; qwen14T aguarda decisao.
+v3 2026-12-06T00:14:44Z: qwen14T abortado por temperatura (83 C) em 05/12 23:43Z sem conversa concluida; refeito com -np 2 e vigia a cada 5 s (pausa 76, retoma 68, aborta 83). gemma26T igual ao v2.
+v2 2026-12-06T00:14:44Z commit=760977172ad9580e85b76a2835f48b8fbfe9676d: qwen14T/gemma26T refeitos com TV_THINK=1 (antes rodaram com raciocinio desligado, arquivos em /home/diego/teste_venda/quarentena_a2_raciocinio_desligado_0512); TV_MAXTOK_EXTRA=2100 em qwen14T, gemma26T, gptoss
+qwen3-14b-q4_K_M.gguf cfg=[-ngl 99 -np 2 -c 12288] 
+v7 2026-12-06T00:24:36Z: qwen14T com -np 2 pausava sem parar (59 pausas em 7 min, 0 conversas); troca para -np 1 com as 3 repeticoes em sequencia (1 cliente por vez, sem fila no servidor), decisao Dr. Diego 06/12. gemma26T e gemma26 100% GPU como no v6.
+v6 2026-12-06T00:24:36Z: Gemma 26B (q4_0) rodava com --n-cpu-moe 4 sem necessidade (prod roda 100% na placa); como o artigo 2 mede latencia, gemma26 e gemma26T refeitos 100% na GPU, decisao Dr. Diego 05/12. Rodadas com offload em quarentena_a2_gemma26_offload_0512 (sensibilidade). Ordem: qwen14T (-np 2, ar-condicionado ligado), gemma26T, gemma26.
+v5 2026-12-06T00:24:36Z: ultima tentativa qwen14T com -np 2 -c 12288 (ar-condicionado ligado), pedido Dr. Diego 05/12; se abortar por calor, qwen14T sai do artigo 2 como limitacao declarada.
+v4 2026-12-06T00:24:36Z: qwen14T abortado de novo por temperatura com -np 2 (23:53Z, 1 conversa); pausa agora congela tambem o llama-server. Roda so gemma26T; qwen14T aguarda decisao.
+v3 2026-12-06T00:24:36Z: qwen14T abortado por temperatura (83 C) em 05/12 23:43Z sem conversa concluida; refeito com -np 2 e vigia a cada 5 s (pausa 76, retoma 68, aborta 83). gemma26T igual ao v2.
+v2 2026-12-06T00:24:36Z commit=760977172ad9580e85b76a2835f48b8fbfe9676d: qwen14T/gemma26T refeitos com TV_THINK=1 (antes rodaram com raciocinio desligado, arquivos em /home/diego/teste_venda/quarentena_a2_raciocinio_desligado_0512); TV_MAXTOK_EXTRA=2100 em qwen14T, gemma26T, gptoss
+qwen3-14b-q4_K_M.gguf cfg=[-ngl 99 -np 1 -c 6144] 
+v8 2026-12-06T00:49:42Z: qwen14T EXCLUIDO do artigo 2 por estrangulamento termico (criterio Dr. Diego 06/12: projecao > 10 h). Com -np 1: 7 conversas em 24,5 min (~3,5 min/conversa, projecao ~11,7 h para as 201 restantes), 46 pausas termicas; antes abortou 2x a 83 C (-np 3 e -np 2). 9 conversas parciais guardadas em excluido_a2_qwen14T_termico_0612 (nao entram na analise). Segue gemma26T e gemma26 100% GPU.
+v7 2026-12-06T00:49:42Z: qwen14T com -np 2 pausava sem parar (59 pausas em 7 min, 0 conversas); troca para -np 1 com as 3 repeticoes em sequencia (1 cliente por vez, sem fila no servidor), decisao Dr. Diego 06/12. gemma26T e gemma26 100% GPU como no v6.
+v6 2026-12-06T00:49:42Z: Gemma 26B (q4_0) rodava com --n-cpu-moe 4 sem necessidade (prod roda 100% na placa); como o artigo 2 mede latencia, gemma26 e gemma26T refeitos 100% na GPU, decisao Dr. Diego 05/12. Rodadas com offload em quarentena_a2_gemma26_offload_0512 (sensibilidade). Ordem: qwen14T (-np 2, ar-condicionado ligado), gemma26T, gemma26.
+v5 2026-12-06T00:49:42Z: ultima tentativa qwen14T com -np 2 -c 12288 (ar-condicionado ligado), pedido Dr. Diego 05/12; se abortar por calor, qwen14T sai do artigo 2 como limitacao declarada.
+v4 2026-12-06T00:49:42Z: qwen14T abortado de novo por temperatura com -np 2 (23:53Z, 1 conversa); pausa agora congela tambem o llama-server. Roda so gemma26T; qwen14T aguarda decisao.
+v3 2026-12-06T00:49:42Z: qwen14T abortado por temperatura (83 C) em 05/12 23:43Z sem conversa concluida; refeito com -np 2 e vigia a cada 5 s (pausa 76, retoma 68, aborta 83). gemma26T igual ao v2.
+v2 2026-12-06T00:49:42Z commit=760977172ad9580e85b76a2835f48b8fbfe9676d: qwen14T/gemma26T refeitos com TV_THINK=1 (antes rodaram com raciocinio desligado, arquivos em /home/diego/teste_venda/quarentena_a2_raciocinio_desligado_0512); TV_MAXTOK_EXTRA=2100 em qwen14T, gemma26T, gptoss
+gemma-4-26B-A4B-it-qat-q4_0.gguf cfg=[-ngl 99 -np 3 -c 18432] 
+gemma-4-26B-A4B-it-qat-q4_0.gguf cfg=[-ngl 99 -np 3 -c 18432] 
+ventoinha 2026-12-06T02:32:05Z: curva agressiva (gpu-ventoinha.service) ligada entre a2_gemma26T e a2_gemma26; vale para a2_gemma26 e todo o artigo 3 (refeito). Pedido Dr. Diego 06/12.
