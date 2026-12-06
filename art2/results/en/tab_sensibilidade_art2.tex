@@ -1,0 +1,29 @@
+%% Gerado por custo_sensibilidade.py
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{\emph{Post hoc} sensitivity analysis: agent cost per 1,000 correct outcomes by daily volume, local Gemma 4 26B-A4B (measured GPU energy + card amortized over 3 years, no idle draw) against the orchestrated cloud agents of Article~1, without prompt caching (list price) and with caching (80\% of input tokens read from cache at US\$\,0.01 (Haiku) or US\$\,0.10 (Sonnet) per million, the rest written at US\$\,0.125 or US\$\,2.50). ``Continuous'' is the volume measured in the run (4{,}266 conversations/day). Break-even: daily volume above which local is cheaper; in parentheses, with the card powered 24 h and drawing 19\,W when not in a conversation. R\$ in Brazil, US\$ in the US.}
+\label{tab:sens2}
+\begin{tabular}{lrrrr}
+\toprule
+& Teresina (R\$) & S\~ao Paulo (R\$) & Texas (US\$) & California (US\$) \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Local, conversations/day}} \\
+\quad 50 & 170.86 & 170.62 & 12.44 & 12.51 \\
+\quad 200 & 43.25 & 43.01 & 3.17 & 3.23 \\
+\quad 1{,}000 & 9.22 & 8.98 & 0.69 & 0.76 \\
+\quad continuous (4{,}266) & 2.71 & 2.46 & 0.22 & 0.29 \\
+\multicolumn{5}{@{}l}{\emph{Cloud}} \\
+\quad Claude Haiku 5.5, orch., no cache & 21.41 & 21.41 & 3.63 & 3.63 \\
+\quad Claude Haiku 5.5, orch., cached & 9.36 & 9.36 & 1.59 & 1.59 \\
+\quad Claude Sonnet 5.5, orch., no cache & 380.71 & 380.71 & 64.61 & 64.61 \\
+\quad Claude Sonnet 5.5, orch., cached & 153.69 & 153.69 & 26.08 & 26.08 \\
+\multicolumn{5}{@{}l}{\emph{Break-even (conversations/day)}} \\
+\quad vs Haiku, no cache & 411 (459) & 406 (438) & 174 (204) & 177 (237) \\
+\quad vs Haiku, cached & 984 (1{,}080) & 957 (1{,}020) & 408 (475) & 427 (561) \\
+\quad vs Sonnet, no cache & 22 (25) & 22 (24) & 10 (11) & 10 (13) \\
+\quad vs Sonnet, cached & 56 (63) & 56 (60) & 24 (28) & 24 (32) \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,28 @@
+%% Gerado por extra_art1.py
+\begin{table}[htbp]
+\centering
+\small
+\caption{Registered vs done, one row per item of the preregistration. D numbers refer to the deviations list.}
+\label{tab:regfeito1x}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{p{0.16\linewidth}p{0.27\linewidth}p{0.27\linewidth}p{0.19\linewidth}}
+\toprule
+Item & Registered & Done & Status \\
+\midrule
+Sample & 70 personas $\times$ 3 repetitions $\times$ 6 configurations = 1,260 & 1260 analysed; 0 excluded after re-runs & As registered \\
+Execution order & Configurations interleaved & Cloud in pairs; local in a separate concurrent stream & D2 \\
+Primary endpoint & Correct outcome; mixed logistic model; Holm over H1 to H4 & Primary judge label, same model and correction & As registered \\
+Adjudication & Physician decides judge disagreements (outcome, or rules differing by 2 or more) & Not performed & D11 \\
+H5 human sample & 120 conversations (20 per configuration) & 36 (6 per configuration), plus 4 extra & D11 \\
+Test-retest & 20\% re-rated after 7 days or more & Not performed & D12 \\
+Cost (cloud) & Per conversation & Not available & D4 \\
+GPU energy (local) & Per conversation & Not reported: partial log, C5 and C6 concurrent & Outcomes (f), no D number \\
+Per-persona index & Registered as index & Reported in Table~\ref{tab:indice1x} & Added \\
+Second judge (Gemini) & All conversations, mode ``4 Neon'', medium reasoning & n/d conversations, 252 batches, deeper-analysis mode & D7 \\
+Third judge (ChatGPT) & Not registered & Run on the 150 blinded page items; not analysed & Undeclared \\
+Latency & Median seconds per agent turn & Median over conversations of the per-conversation mean & D3 \\
+Judge re-runs & Up to 2 if parsing fails & Not needed (0 failures) & D6 \\
+Censoring sensitivity & Not registered & Contrasts refitted without 272 censored & D14 \\
+\bottomrule
+\end{tabular}}
+\end{table}

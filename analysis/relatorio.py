@@ -216,7 +216,7 @@ def pareto_fig(base, pontos, paineis):
             cor = "#c0392b" if n in fr else "#1f4e79"
             ax.errorbar([x], [v["taxa"] * 100], yerr=[[100 * (v["taxa"] - v["lo"])], [100 * (v["hi"] - v["taxa"])]],
                         fmt="o", color=cor, ms=5, capsize=2, lw=1)
-            ax.annotate(v.get("rotulo", n), (x, v["taxa"] * 100), textcoords="offset points", xytext=(4, 4), fontsize=7)
+            ax.annotate(v.get("rotulo", n), (x, v["taxa"] * 100), textcoords="offset points", xytext=v.get("xytext", (4, 4)), ha=v.get("ha", "left"), fontsize=7)
         fx = sorted([(pts[n][0], pts[n][1]) for n in fr])
         if len(fx) > 1:
             ax.step([a for a, _ in fx], [100 * b for _, b in fx], where="post", color="#c0392b", lw=0.8, ls=":")

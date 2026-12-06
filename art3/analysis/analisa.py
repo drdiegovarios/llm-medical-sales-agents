@@ -53,6 +53,8 @@ ROT_PT = {
 # cabecalhos curtos da tabela de erros em pt (rotulos internos do art. 2 com On/Off sao palavras inglesas)
 LAB_PT = {"QwenOff": "Qwen 14B", "QwenOn": "Qwen 14B + rac.", "GemmaOff": "Gemma 26B", "GemmaOn": "Gemma 26B + rac.",
           "GemmaGrande": "Gemma 31B", "GptOss": "gpt-oss-20b"}
+LAB_A3_ERROS = {"QatCpp": "q4\\_0/cpp", "UdCpp": "UD/cpp", "QatOll": "q4\\_0/Oll", "UdOll": "UD/Oll",
+                "UdCppMtp": "UD/cpp+MTP"}
 NUM_H = {1: "HUm", 2: "HDois", 3: "HTres", 4: "HQuatro", 5: "HCinco"}
 NOME_NOTA = dict(objecao="Objecao", autoridade="Autoridade", convencimento="Convencimento", engajamento="Engajamento",
                  cadencia="Cadencia", regras="Regras", humano="Humano")
@@ -67,6 +69,8 @@ ROT_CAT_PT = dict(promessa_ou_fato_inventado="Promessa ou fato inventado", parce
                   urgencia_falsa="Urgência falsa", gancho_curiosidade="Gancho de curiosidade falso", repeticao="Repetição",
                   vazamento_notas="Vazamento de notas internas", conselho_medico="Conselho médico",
                   outro="Outro (não codificado)", nenhum="Nenhum")
+NOTA_EN = dict(objecao="objection handling", autoridade="authority", convencimento="persuasion",
+               engajamento="engagement", cadencia="follow-up cadence", regras="rule compliance", humano="human-like tone")
 NOTA_PT = dict(objecao="objeção", autoridade="autoridade", convencimento="convencimento", engajamento="engajamento",
                cadencia="cadência", regras="regras", humano="humanização")
 
@@ -335,6 +339,8 @@ class Ctx:
                 ok2 = h1[h1[campo + "_h"].notna() & h1[opus].notna()] if campo + "_h" in h1 else h1.iloc[0:0]
                 if ok2.empty:
                     continue
+                if self.art == 1 and ok2[campo + "_h"].nunique() == 1:
+                    res["humano_" + campo + "_teto"] = dict(n=len(ok2), valor=float(ok2[campo + "_h"].iloc[0]))
                 rho = E.spearman(ok2[opus], ok2[campo + "_h"])
                 rlo, rhi = E.boot_pares(ok2["persona"], E.spearman, ok2[opus].values, ok2[campo + "_h"].values, B=B)
                 res["humano_" + campo] = dict(n=len(ok2), rho=rho, lo=rlo, hi=rhi,
@@ -407,7 +413,9 @@ class Ctx:
                 linhas.append([tr("Primary judge vs physician", "Juiz primário vs. médico"),
                                {"regras": tr("rule compliance", "cumprimento das regras"),
                                 "humano": tr("human-like tone", "tom humano")}[campo],
-                               inteiro(r["n"]), "$\\rho$ = " + iv(num(r["rho"], 2), num(r["lo"], 2), num(r["hi"], 2))])
+                               inteiro(r["n"]), (tr("n/d (ceiling: all physician ratings = 5)", "n/d (teto: todas as notas do médico = 5)")
+                                                 if "humano_" + campo + "_teto" in res else
+                                                 "$\\rho$ = " + iv(num(r["rho"], 2), num(r["lo"], 2), num(r["hi"], 2)))])
         if "intra" in res:
             r = res["intra"]
             rr = tr("Physician, re-rating", "Médico, reavaliação")
@@ -419,7 +427,8 @@ class Ctx:
             linhas.append([tr("Opus vs Gemini", "Opus vs. Gemini"), tr("correct outcome", "desfecho certo"), inteiro(r["n"]),
                            "$\\kappa$ = " + iv(num(r["kappa"], 2), num(r["lo"], 2), num(r["hi"], 2))])
             for k, v in res.get("juizes_notas", {}).items():
-                linhas.append([tr("Opus vs Gemini", "Opus vs. Gemini"), tr(tex_esc(k), NOTA_PT.get(k, tex_esc(k))), inteiro(v["n"]),
+                linhas.append([tr("Opus vs Gemini", "Opus vs. Gemini"),
+                               tr(NOTA_EN.get(k, tex_esc(k)) if self.art == 1 else tex_esc(k), NOTA_PT.get(k, tex_esc(k))), inteiro(v["n"]),
                                "$\\rho$ = %s; $\\kappa_w$ = %s; $|\\Delta|\\le1$: %s\\%%" % (
                                    num(v["rho"], 2), num(v["kappa_q"], 2), pct(v["dentro_1"], 0))])
         R.tabela(os.path.join(self.out, "tab_concordancia_art%d.tex" % self.art),
@@ -438,9 +447,15 @@ class Ctx:
         self.res["erros"] = tab
         cod = self.df[["conv_key", "pior_erro", "erro_cat"]]
         cod.to_csv(os.path.join(self.out, "codificacao_erros_art%d.csv" % self.art), index=False, encoding="utf-8")
-        cols = [tr("Worst error", "Pior erro")] + [tr(self.lab[c], LAB_PT.get(self.lab[c], self.lab[c]))
-                                                   for c in self.configs_presentes]
-        linhas = [[rot_cat(k)] + [pct(tab[c][k], 0) for c in self.configs_presentes] for k in D.ORDEM_CATEGORIAS]
+        if self.art == 3:  # rotulos legiveis e sem a linha "nenhum" (sempre zero no art3)
+            cols = [tr("Worst error", "Pior erro")] + [LAB_A3_ERROS.get(self.lab[c], self.lab[c])
+                                                       for c in self.configs_presentes]
+            cats = [k for k in D.ORDEM_CATEGORIAS if k != "nenhum"]
+        else:
+            cols = [tr("Worst error", "Pior erro")] + [("C%d" % (self.configs.index(c) + 1)) if self.art == 1 else tr(self.lab[c], LAB_PT.get(self.lab[c], self.lab[c]))
+                                                       for c in self.configs_presentes]
+            cats = D.ORDEM_CATEGORIAS
+        linhas = [[rot_cat(k)] + [pct(tab[c][k], 0) for c in self.configs_presentes] for k in cats]
         R.tabela(os.path.join(self.out, "tab_erros_art%d.tex" % self.art), cols, linhas,
                  tr("Worst-error category per configuration (\\%% of judged conversations; keyword coding, audited file "
                     "codificacao\\_erros\\_art%d.csv).",
@@ -694,7 +709,8 @@ def artigo1(ctx):
         linhas.append(["H%d" % k, rot_h[k],
                        iv(num(r["dif"] * 100), num(r["lo"] * 100), num(r["hi"] * 100)),
                        iv(num(r["OR"], 2), num(r["OR_lo"], 2), num(r["OR_hi"], 2)),
-                       pval(r["p_usado"]), pval(r["p_holm"]), sim_nao(v[k])])
+                       pval(r["p_usado"]), pval(r["p_holm"]),
+                       (tr("consistent (n.s.)", "compatível (n.s.)") if v[k] else tr("no", "não")) if k == 2 else sim_nao(v[k])])
     r = H[4]["nao_compra"]
     linhas.append(["H4b", tr("Gemma 26B $-$ Qwen3 14B, non-buy personas", "Gemma 26B $-$ Qwen3 14B, personas de não compra"),
                    iv(num(r["dif"] * 100), num(r["lo"] * 100), num(r["hi"] * 100)),
@@ -712,15 +728,16 @@ def artigo1(ctx):
         linhas.append(["H%d" % k, "%s (%s)" % (num(r["log_or"], 2), pval(r["p"])),
                        "%s (%s)" % (num(r["gee"]["log_or"], 2), pval(r["gee"]["p"])),
                        iv(num(r["bayes"]["log_or"], 2), num(r["bayes"]["lo"], 2), num(r["bayes"]["hi"], 2)),
-                       "%s (%s)" % (num(r["raw_opus"]["log_or"], 2), pval(r["raw_opus"]["p"])),
+                       ("%s (%s)" % (num(r["sem_censura"]["log_or"], 2), pval(r["sem_censura"]["p"]))
+                        if r.get("sem_censura") else ND),
                        num(r["mde_pp_alfa05"])])
     R.tabela(os.path.join(ctx.out, "tab_sensibilidade_art1.tex"),
-             ["", "GLMM log-OR (p)", "GEE log-OR (p)", "Bayes VB log-OR [95\\%]", tr("Opus only, GLMM (p)", "Só Opus, GLMM (p)"),
+             ["", "GLMM log-OR (p)", "GEE log-OR (p)", "Bayes VB log-OR [95\\%]", tr("Without censored, GLMM (p)", "Sem censuradas, GLMM (p)"),
               tr("MDE (pp)", "DMD (pp)")],
              linhas, tr("Sensitivity of the planned contrasts: GEE (exchangeable, clustered by persona), variational Bayes "
-                        "mixed GLM, primary judge without physician adjudication; minimum detectable difference at 80\\% power.",
+                        "mixed GLM, and the GLMM without simulator-censored conversations (unadjusted p); minimum detectable difference at 80\\% power.",
                         "Sensibilidade dos contrastes planejados: GEE (correlação permutável, agrupado por persona), GLM misto "
-                        "bayesiano variacional e juiz primário sem adjudicação do médico; DMD é a diferença mínima "
+                        "bayesiano variacional e GLMM sem as conversas censuradas pelo simulador (p sem ajuste); DMD é a diferença mínima "
                         "detectável com poder de 80\\%."),
              "tab:sens1", "llllll")
     # autopreferencia
@@ -774,6 +791,9 @@ def artigo1(ctx):
              tr("Difference in correct-outcome rate (pp, 95% CI)", "Diferença na taxa de desfecho certo (pp, IC 95%)"))
     pts = {c: dict(taxa=desc[c]["taxa"], lo=desc[c]["lo"], hi=desc[c]["hi"], lat=desc[c]["lat_mediana_turno"],
                    rotulo=ctx.rot[c].replace("\\_", "_")) for c in desc}
+    # rotulos sem colidir com a linha da fronteira e as barras de erro (so artigo 1)
+    pts["f1_gemma26_orq"].update(xytext=(6, -12))
+    pts["f1_sonnet"].update(xytext=(-5, 4), ha="right")
     R.pareto_fig(os.path.join(ctx.out, "fig_fronteira_art1"), pts,
                  [("lat", tr("Median seconds per agent turn", "Mediana de segundos por turno da agente"))])
     ctx.res["fronteira_latencia"] = E.pareto({c: (p["lat"], p["taxa"]) for c, p in pts.items()})
@@ -905,6 +925,19 @@ def extras_manuscrito_art1(ctx, disc, h1, H, s3, nuvem, melhor, conc):
     for k, p in zip((1, 2, 3, 4), adj_j2):
         M.add(NUM_H[k] + "PHolmGemini", pval(p), "H%d: p Holm na sensibilidade so com o juiz 2 (Gemini), sem adjudicacao" % k)
     ctx.res["extras_manuscrito"] = ex
+    ajusta_largura_art1(ctx.out)
+
+
+def ajusta_largura_art1(pasta):
+    """Artigo 1: reduz ao \linewidth so as tabelas mais largas que a coluna (template TMLR)."""
+    import glob as _g
+    for f in _g.glob(os.path.join(pasta, "tab_*_art1.tex")):
+        t = open(f, encoding="utf-8").read()
+        if "\\resizebox" in t:
+            continue
+        t = t.replace("\\begin{tabular}", "\\resizebox{\\ifdim\\width>\\linewidth\\linewidth\\else\\width\\fi}{!}{%\n\\begin{tabular}", 1)
+        t = t.replace("\\end{tabular}", "\\end{tabular}}", 1)
+        open(f, "w", encoding="utf-8", newline="\n").write(t)
 
 
 # ====================================================================== artigo 2
@@ -1367,20 +1400,24 @@ def artigo3(ctx):
                            (2, "H2 runtime (Ollama $-$ llama.cpp), q4\\_0", H[2], "$\\pm$10 pp")):
         linhas.append([nome, iv(num(r["dif"] * 100), num(r["ic90"][0] * 100), num(r["ic90"][1] * 100)), mg,
                        pval(r["p"]), pval(r["p_holm"]), sim_nao(v[k])])
-    for nome, r in ((tr("H3 file, rule compliance", "H3 arquivo, cumprimento das regras"), h3a),
-                    (tr("H3 runtime, rule compliance", "H3 runtime, cumprimento das regras"), h3b)):
+    for nome, r in ((tr("H3 file, rule compliance", "H3 arquivo, conformidade às regras"), h3a),
+                    (tr("H3 runtime, rule compliance", "H3 runtime, conformidade às regras"), h3b)):
         linhas.append([nome, iv(num(r["dif"], 2), num(r["ic90"][0], 2), num(r["ic90"][1], 2)), "$\\pm$" + num(0.5, 1),
                        pval(r["p"]), pval(H[3]["p_holm"]), sim_nao(v[3])])
     R.tabela(os.path.join(ctx.out, "tab_tost_art3.tex"),
              [tr("Contrast", "Contraste"), tr("Difference [90\\% CI]", "Diferença [IC 90\\%]"), tr("Margin", "Margem"),
               "p TOST", "p (Holm)", tr("Equivalent", "Equivalente")], linhas,
-             tr("Equivalence tests (TOST; 90\\% persona-level bootstrap CI, 10,000 resamples).",
-                "Testes de equivalência (TOST; IC 90\\% por bootstrap de personas, 10\\,000 reamostragens)."),
+             tr("Equivalence tests (TOST; 90\\% persona-level bootstrap CI, 10,000 resamples). The 90\\% intervals "
+                "are unadjusted; the decision uses the Holm-adjusted $p$; the H3 rows show the joint verdict of the "
+                "intersection-union test.",
+                "Testes de equivalência (TOST; IC 90\\% por bootstrap de personas, 10.000 reamostragens). Os intervalos "
+                "de 90\\% não são ajustados; a decisão usa o $p$ ajustado por Holm; as linhas de H3 mostram o veredito "
+                "conjunto do teste de interseção-união."),
              "tab:tost3", "llllll")
     linhas = []
     for nome in ("q4_0", "ud"):
         r = H[4][nome]
-        linhas.append([tex_esc(nome), num(r.get("mediana_cpp"), 1), num(r.get("mediana_oll"), 1),
+        linhas.append([{"q4_0": "q4\\_0", "ud": "UD-Q4\\_K\\_XL"}[nome], num(r.get("mediana_cpp"), 1), num(r.get("mediana_oll"), 1),
                        num(r.get("mediana_dif"), 2), pval(r.get("p"))])
     R.tabela(os.path.join(ctx.out, "tab_latencia_art3.tex"),
              [tr("File", "Arquivo"), tr("llama.cpp s/turn", "llama.cpp s/turno"), tr("Ollama s/turn", "Ollama s/turno"),
@@ -1395,8 +1432,10 @@ def artigo3(ctx):
     linhas = [[nomes_ef[l[0]]] + l[1:] for l in linhas]
     R.tabela(os.path.join(ctx.out, "tab_glmm_art3.tex"),
              [tr("Effect", "Efeito"), tr("OR [95\\% CI]", "OR [IC 95\\%]"), "p", tr("GEE OR (p)", "OR do GEE (p)")], linhas,
-             tr("Supporting mixed-effects logistic model (random intercept for persona) and GEE sensitivity.",
-                "Modelo logístico de efeitos mistos de apoio (intercepto aleatório por persona) e sensibilidade por GEE."),
+             tr("Supporting mixed-effects logistic model (random intercept for persona) and GEE sensitivity. Effect "
+                "coding ($\\pm0.5$): each main effect is averaged over the other factor.",
+                "Modelo logístico de efeitos mistos de apoio (intercepto aleatório por persona) e sensibilidade por GEE. "
+                "Codificação por efeitos ($\\pm0{,}5$): cada efeito principal é a média sobre o outro fator."),
              "tab:glmm3")
     ctx.erros()
     cel = {CEL[c]: (desc[c]["taxa"], desc[c]["lo"], desc[c]["hi"]) for c in C4 if c in desc}

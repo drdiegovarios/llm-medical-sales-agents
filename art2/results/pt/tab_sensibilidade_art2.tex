@@ -1,0 +1,29 @@
+%% Gerado por custo_sensibilidade.py
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{An\'alise de sensibilidade \emph{post hoc}: custo do agente por 1.000 desfechos certos conforme o volume di\'ario, Gemma 4 26B-A4B local (energia de GPU medida + placa amortizada em 3 anos, sem consumo ocioso) contra os agentes orquestrados na nuvem do Artigo~1, sem cache de prompt (pre\c{c}o de tabela) e com cache (80\% dos tokens de entrada lidos do cache a US\$\,0,01 (Haiku) ou US\$\,0,10 (Sonnet) por milh\~ao, o resto gravado a US\$\,0,125 ou US\$\,2,50). ``Cont\'inuo'' \'e o volume medido na rodada (4.266 conversas/dia). Ponto de equil\'ibrio: volume di\'ario acima do qual o local fica mais barato; entre par\^enteses, com a placa ligada 24 h e 19\,W ociosos fora das conversas. R\$ no Brasil, US\$ nos EUA.}
+\label{tab:sens2}
+\begin{tabular}{lrrrr}
+\toprule
+& Teresina (R\$) & S\~ao Paulo (R\$) & Texas (US\$) & Calif\'ornia (US\$) \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Local, conversas/dia}} \\
+\quad 50 & 170{,}86 & 170{,}62 & 12{,}44 & 12{,}51 \\
+\quad 200 & 43{,}25 & 43{,}01 & 3{,}17 & 3{,}23 \\
+\quad 1.000 & 9{,}22 & 8{,}98 & 0{,}69 & 0{,}76 \\
+\quad cont\'inuo (4.266) & 2{,}71 & 2{,}46 & 0{,}22 & 0{,}29 \\
+\multicolumn{5}{@{}l}{\emph{Nuvem}} \\
+\quad Claude Haiku 5.5, orq., sem cache & 21{,}41 & 21{,}41 & 3{,}63 & 3{,}63 \\
+\quad Claude Haiku 5.5, orq., com cache & 9{,}36 & 9{,}36 & 1{,}59 & 1{,}59 \\
+\quad Claude Sonnet 5.5, orq., sem cache & 380{,}71 & 380{,}71 & 64{,}61 & 64{,}61 \\
+\quad Claude Sonnet 5.5, orq., com cache & 153{,}69 & 153{,}69 & 26{,}08 & 26{,}08 \\
+\multicolumn{5}{@{}l}{\emph{Equil\'ibrio (conversas/dia)}} \\
+\quad vs Haiku, sem cache & 411 (459) & 406 (438) & 174 (204) & 177 (237) \\
+\quad vs Haiku, com cache & 984 (1.080) & 957 (1.020) & 408 (475) & 427 (561) \\
+\quad vs Sonnet, sem cache & 22 (25) & 22 (24) & 10 (11) & 10 (13) \\
+\quad vs Sonnet, com cache & 56 (63) & 56 (60) & 24 (28) & 24 (32) \\
+\bottomrule
+\end{tabular}
+\end{table}
