@@ -190,6 +190,19 @@ import glob
 for pasta in (out_en, out_pt):
     for f in glob.glob(os.path.join(pasta, "tab_*_art2.tex")):
         t = open(f, encoding="utf-8").read()
+        # readable configuration IDs instead of internal labels (tab_erros_art2, EN)
+        for a, b in (("QwenOff", "Q14"), ("GemmaOff", "G26"), ("GemmaOn", "G26-R"), ("GemmaGrande", "G31"), ("GptOss", "GPT20")):
+            t = t.replace(" " + a + " ", " " + b + " ")
+        # the second-judge table stays visible with pending cells until analisa.py --juiz2 fills it
+        if os.path.basename(f) == "tab_concordancia_art2.tex" and "\\midrule\n\\bottomrule" in t:
+            pt_ = pasta == out_pt
+            pend = "pendente" if pt_ else "pending"
+            jj = "Juiz principal x Gemini" if pt_ else "Primary judge vs Gemini"
+            med = (("$\\kappa$, desfecho certo", "$\\rho$, regras", "$\\rho$, humaniza\\c{c}\\~ao") if pt_ else
+                   ("$\\kappa$, correct outcome", "$\\rho$, compliance", "$\\rho$, humanization"))
+            corpo = "\n".join("%s & %s & %s & %s \\\\" % (jj, m, pend, pend) for m in med)
+            t = t.replace("\\midrule\n\\bottomrule", "\\midrule\n" + corpo + "\n\\bottomrule")
+        open(f, "w", encoding="utf-8", newline="\n").write(t)
         if "\\resizebox" in t or "\\begin{tabular}" not in t:
             continue
         t = t.replace("\\begin{tabular}", "\\resizebox{\\ifdim\\width>\\linewidth\\linewidth\\else\\width\\fi}{!}{\\begin{tabular}", 1)
