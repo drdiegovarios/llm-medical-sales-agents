@@ -176,6 +176,36 @@ with open(os.path.join(OUT, "mtp_aceitacao_por_requisicao_art3.csv"), "w", encod
         if "n" in T[t]:
             f.write("%d,%d,%.2f,%d,%d\n" % (t, T[t]["n"], T[t]["ems"], T[t].get("acc", 0), T[t].get("gen", 0)))
 
+# macros for the manuscript (sensitivity intervals and noise floor), so text and figure share one source
+SENS = {("q4_cpp", "q4_cpp_old"): "ReQat", ("ud_cpp", "ud_cpp_old"): "ReUd", ("mtp", "mtp_old"): "ReMtp",
+        ("mtp", "ud_cpp"): "MtpVsSem", ("ud_cpp_old", "q4_cpp_old"): "HUmAntiga", ("q4_oll", "q4_cpp_old"): "HDoisAntiga"}
+
+
+def num(v, lang, sign=False):
+    v = round(v, 1) + 0.0
+    t = "%.1f" % abs(v)
+    if lang == "pt":
+        t = t.replace(".", "{,}")
+    if v < 0:
+        return "$-" + t + "$"
+    return ("$+" + t + "$") if sign and v > 0 else t.replace("{,}", ",")
+
+
+for lang, out in (("en", OUT), ("pt", OUT_PT)):
+    lines = ["% Gerado por art3_extras.py"]
+    for c in res["contrastes"]:
+        nm = SENS.get((c["a"], c["b"]))
+        if not nm:
+            continue
+        for k, key, sg in (("Dif", "dif", True), ("Lo", "lo95", False), ("Hi", "hi95", False),
+                           ("LoNoventa", "lo90", False), ("HiNoventa", "hi90", False)):
+            lines.append("\\newcommand{\\RaTresSens%s%s}{%s}" % (nm, k, num(c[key], lang, sg)))
+        lines.append("\\newcommand{\\RaTresSens%sEP}{%s}" % (nm, num(c["se"], lang)))
+    re_q = [c for c in res["contrastes"] if (c["a"], c["b"]) == ("q4_cpp", "q4_cpp_old")][0]
+    lines.append("\\newcommand{\\RaTresSensReQatEmEP}{%s}" % num(re_q["dif"] / re_q["se"], lang))
+    lines.append("\\newcommand{\\RaTresRmsNulos}{%s}" % num(res["rms_nulos"], lang))
+    open(os.path.join(out, "extras_art3.tex"), "w", encoding="utf8", newline="\n").write("\n".join(lines) + "\n")
+
 # noise-floor figure
 import matplotlib
 matplotlib.use("Agg")
